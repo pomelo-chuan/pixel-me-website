@@ -1,0 +1,32 @@
+# Pixel Timer Website
+
+极轻量纯静态官网与隐私政策页面，供 **像素时钟（Pixel Timer）** iOS 应用上架 App Store 使用，零构建步骤、零外部依赖，可直接部署到 **Cloudflare Pages**。
+
+## 目录结构
+
+- `index.html` — 静态产品介绍页（复用 `pixel-timer` 静态像素画、宠物静帧与桌面图标，支持中/英切换）
+- `privacy/index.html` — 隐私政策页（路径为 `/privacy/`，支持中/英切换及 `?lang=zh` / `?lang=en`）
+- `assets/` — 精简静态像素素材、`Silkscreen.ttf`（31.5 KB，含 OFL 许可）、CSS 与极简双语脚本
+- `_headers` / `_redirects` — Cloudflare Pages 缓存、安全响应头与重定向配置
+
+## 部署到 Cloudflare Pages
+
+### 方式一：通过 GitHub 自动部署（推荐）
+1. 将本仓库推送到 GitHub。
+2. 登录 Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**。
+3. 选择本仓库，构建配置保持最简：
+   - **Framework preset**: `None`
+   - **Build command**: 留空
+   - **Build output directory**: `/`（或 `.`）
+4. 点击 **Save and Deploy**，绑定自定义域名即可。
+
+### 方式二：使用 Wrangler CLI 直接上传
+```sh
+npx wrangler pages deploy . --project-name=pixel-timer-website
+```
+
+## App Store Connect 填写参考
+
+- **Privacy Policy URL**: `https://<你的域名>/privacy/`
+- **Support URL**: `https://<你的域名>/#support`
+- 上架后可将 `index.html` 中的 App Store 按钮链接替换为你的正式商店链接。

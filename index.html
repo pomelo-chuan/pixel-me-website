@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-zh="像素时钟 Pixel Timer — 离线的 iPhone 像素时钟" data-en="Pixel Timer — Offline Pixel Clock for iPhone">像素时钟 Pixel Timer — 离线的 iPhone 像素时钟</title>
+  <meta name="description"
+        data-zh="一个离线的 iPhone 像素时钟。四处随日照流转的像素风景，四位像素小宠物，以及配套主屏幕小组件。"
+        data-en="An offline pixel clock for iPhone with four pixel landscapes, local sunlight transitions, pixel pets, and Home Screen widgets."
+        content="一个离线的 iPhone 像素时钟。四处随日照流转的像素风景，四位像素小宠物，以及配套主屏幕小组件。">
+  <link rel="icon" type="image/png" href="assets/img/icons/cat.png">
+  <link rel="apple-touch-icon" href="assets/img/icons/cat.png">
+  <script>try{var t=localStorage.getItem("pixel_timer_theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(_){}</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="./" aria-label="Pixel Timer">
+        <img class="brand__icon pixelated" src="assets/img/icons/cat.png" width="28" height="28" alt="">
+        <span class="brand__text">
+          <span class="brand__en">PIXEL TIMER</span>
+          <span class="brand__zh" data-zh="像素时钟" data-en="Offline iPhone Clock">像素时钟</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <div class="nav__links">
+          <a href="privacy/" data-zh="隐私政策" data-en="Privacy">隐私政策</a>
+        </div>
+        <div class="theme-toggle" role="group" aria-label="Appearance">
+          <button type="button" data-set-theme="light" aria-pressed="false" title="浅色模式" aria-label="Light mode">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="2.8"/><path d="M8 1.5v1.3M8 13.2v1.3M1.5 8h1.3M13.2 8h1.3M3.4 3.4l.9.9M11.7 11.7l.9.9M12.6 3.4l-.9.9M4.3 11.7l-.9.9"/></svg>
+          </button>
+          <button type="button" data-set-theme="dark" aria-pressed="false" title="暗黑模式" aria-label="Dark mode">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.3 9.7A5.6 5.6 0 0 1 6.3 2.7a5.6 5.6 0 1 0 7 7Z"/></svg>
+          </button>
+          <button type="button" data-set-theme="system" aria-pressed="true" title="跟随系统" aria-label="System appearance">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2.5" width="12" height="8.5" rx="1.2"/><path d="M5.5 13.5h5M8 11v2.5"/></svg>
+          </button>
+        </div>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-set-lang="zh" aria-pressed="true">中</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__head">
+          <div class="hero__copy">
+            <div class="kicker">
+              <span class="kicker__dot"></span>
+              <span data-zh="IOS 17+ · 100% 离线运行" data-en="IOS 17+ · 100% OFFLINE">IOS 17+ · 100% 离线运行</span>
+            </div>
+            <h1 class="hero__title" data-zh="放在桌面上的离线像素时钟" data-en="A quiet offline pixel clock for iPhone">放在桌面上的离线像素时钟</h1>
+            <p class="hero__desc"
+               data-zh="四处随天光流转的像素风景、四位陪伴日常的小宠物，以及配套主屏幕小组件。无广告、无账号、完全离线运行。"
+               data-en="Four pixel landscapes that follow local daylight, four pixel pets, and matching Home Screen widgets—with no ads, no accounts, and zero tracking.">
+              四处随天光流转的像素风景、四位陪伴日常的小宠物，以及配套主屏幕小组件。无广告、无账号、完全离线运行。
+            </p>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#support" data-zh="即将登陆 App Store" data-en="Coming to the App Store">即将登陆 App Store</a>
+            <span class="hero__meta" data-zh="iPhone · 支持横竖屏与小组件" data-en="iPhone · Portrait, Landscape &amp; Widgets">iPhone · 支持横竖屏与小组件</span>
+          </div>
+        </div>
+
+        <figure class="hero-frame" style="margin: 0;">
+          <div class="hero-frame__screen">
+            <img class="hero-frame__img hero-frame__img--light pixelated" src="assets/img/hero-city.png" width="260" height="120" alt="Pixel Timer — Tideline City at dusk">
+            <img class="hero-frame__img hero-frame__img--dark pixelated" src="assets/img/hero-city-night.png" width="260" height="120" alt="Pixel Timer — Tideline City at night">
+            <div class="hero-frame__clock" aria-hidden="true">
+              <div class="hero-frame__date">2026/11/29</div>
+              <div class="hero-frame__time">18:07</div>
+            </div>
+          </div>
+          <figcaption class="hero-frame__caption">
+            <span data-zh="汐轨城 · 橘白猫" data-en="Tideline City · Orange Cat">汐轨城 · 橘白猫</span>
+            <span data-zh="支持跟随当地日照自动切换昼夜" data-en="Transitions automatically with local daylight">支持跟随当地日照自动切换昼夜</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="scenes">
+      <div class="container">
+        <div class="section__head">
+          <div class="kicker">01 / SCENES</div>
+          <h2 class="section__title" data-zh="四处像素风景" data-en="Four Pixel Landscapes">四处像素风景</h2>
+        </div>
+
+        <div class="scene-grid">
+          <article class="scene-card">
+            <img class="scene-card__img pixelated" src="assets/img/thumbs/city.png" width="260" height="120" loading="lazy" alt="Tideline City">
+            <div class="scene-card__body">
+              <div class="scene-card__top">
+                <span class="scene-card__name" data-zh="汐轨城" data-en="Tideline City">汐轨城</span>
+                <span class="scene-card__code">01</span>
+              </div>
+              <p class="scene-card__desc" data-zh="港城高架电车定时驶过，天暗后窗灯依次亮起。" data-en="Harbor transit town with a passing train and glowing evening windows.">港城高架电车定时驶过，天暗后窗灯依次亮起。</p>
+            </div>
+          </article>
+
+          <article class="scene-card">
+            <img class="scene-card__img pixelated" src="assets/img/thumbs/lake.png" width="260" height="120" loading="lazy" alt="Lakeside">
+            <div class="scene-card__body">
+              <div class="scene-card__top">
+                <span class="scene-card__name" data-zh="湖畔" data-en="Lakeside">湖畔</span>
+                <span class="scene-card__code">02</span>
+              </div>
+              <p class="scene-card__desc" data-zh="远山、轻摆的垂柳与倒映日落和新月的静水。" data-en="Distant mountains, a swaying willow, and sunset reflections on the lake.">远山、轻摆的垂柳与倒映日落和新月的静水。</p>
+            </div>
+          </article>
+
+          <article class="scene-card">
+            <img class="scene-card__img pixelated" src="assets/img/thumbs/reedcove.png" width="260" height="120" loading="lazy" alt="Reed Cove">
+            <div class="scene-card__body">
+              <div class="scene-card__top">
+                <span class="scene-card__name" data-zh="芦帆湾" data-en="Reed Cove">芦帆湾</span>
+                <span class="scene-card__code">03</span>
+              </div>
+              <p class="scene-card__desc" data-zh="浅滩拍水，红帆过湾，湖边小鸭可在这里戏水。" data-en="Shallow bay ripples and passing sailboats, where the duckling splashes.">浅滩拍水，红帆过湾，湖边小鸭可在这里戏水。</p>
+            </div>
+          </article>
+
+          <article class="scene-card">
+            <img class="scene-card__img pixelated" src="assets/img/thumbs/pixelmart.png" width="260" height="120" loading="lazy" alt="Pixel Mart">
+            <div class="scene-card__body">
+              <div class="scene-card__top">
+                <span class="scene-card__name">Pixel Mart</span>
+                <span class="scene-card__code">04</span>
+              </div>
+              <p class="scene-card__desc" data-zh="霞光云海下的街角便利店，夜晚亮起温暖橱窗。" data-en="A cozy corner store beneath evening clouds with warm night lights.">霞光云海下的街角便利店，夜晚亮起温暖橱窗。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section__head">
+          <div class="kicker">02 / OVERVIEW</div>
+          <h2 class="section__title" data-zh="伙伴、图标与细节" data-en="Pets, Icons &amp; Essentials">伙伴、图标与细节</h2>
+        </div>
+
+        <div class="split-grid">
+          <div class="panel">
+            <div class="panel__label" data-zh="四位像素伙伴" data-en="FOUR PIXEL PETS">四位像素伙伴</div>
+            <div class="pet-row">
+              <div class="mini-item">
+                <img class="mini-item__pet pixelated" src="assets/img/pets/cat.png" width="48" height="42" loading="lazy" alt="Orange & white cat">
+                <span data-zh="橘白猫" data-en="Cat">橘白猫</span>
+              </div>
+              <div class="mini-item">
+                <img class="mini-item__pet pixelated" src="assets/img/pets/akita.png" width="48" height="42" loading="lazy" alt="Floppy-eared puppy">
+                <span data-zh="垂耳小狗" data-en="Puppy">垂耳小狗</span>
+              </div>
+              <div class="mini-item">
+                <img class="mini-item__pet pixelated" src="assets/img/pets/chick.png" width="48" height="42" loading="lazy" alt="Chick">
+                <span data-zh="小鸡" data-en="Chick">小鸡</span>
+              </div>
+              <div class="mini-item">
+                <img class="mini-item__pet pixelated" src="assets/img/pets/duckling.png" width="48" height="42" loading="lazy" alt="Lake duckling">
+                <span data-zh="湖边小鸭" data-en="Duckling">湖边小鸭</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel__label" data-zh="三枚可换桌面图标" data-en="ALTERNATE APP ICONS">三枚可换桌面图标</div>
+            <div class="icon-row">
+              <div class="mini-item">
+                <img class="mini-item__icon pixelated" src="assets/img/icons/cat.png" width="48" height="48" loading="lazy" alt="Cat app icon">
+                <span data-zh="橘白猫" data-en="Cat">橘白猫</span>
+              </div>
+              <div class="mini-item">
+                <img class="mini-item__icon pixelated" src="assets/img/icons/puppy.png" width="48" height="48" loading="lazy" alt="Puppy app icon">
+                <span data-zh="垂耳小狗" data-en="Puppy">垂耳小狗</span>
+              </div>
+              <div class="mini-item">
+                <img class="mini-item__icon pixelated" src="assets/img/icons/chick.png" width="48" height="48" loading="lazy" alt="Chick app icon">
+                <span data-zh="小鸡" data-en="Chick">小鸡</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-item">
+            <div class="feature-item__num">01</div>
+            <h3 class="feature-item__title" data-zh="表盘、字体与小组件" data-en="Faces, Fonts &amp; Widgets">表盘、字体与小组件</h3>
+            <p class="feature-item__desc"
+               data-zh="支持 3 款表盘、6 套像素字体、80%–140% 缩放、屏幕常亮，以及小号/中号主屏幕小组件。"
+               data-en="3 clock faces, 6 pixel typefaces, 80%–140% sizing, Keep Awake mode, and Small/Medium Home Screen widgets.">
+              支持 3 款表盘、6 套像素字体、80%–140% 缩放、屏幕常亮，以及小号/中号主屏幕小组件。
+            </p>
+          </article>
+
+          <article class="feature-item">
+            <div class="feature-item__num">02</div>
+            <h3 class="feature-item__title" data-zh="本地离线日照" data-en="Offline Local Sunlight">本地离线日照</h3>
+            <p class="feature-item__desc"
+               data-zh="开启后仅在本机用粗略位置估算当地日出日落，也可随时切换固定时刻，不依赖网络。"
+               data-en="Optionally estimates local sunrise and sunset on-device using approximate location, or pick a fixed time.">
+              开启后仅在本机用粗略位置估算当地日出日落，也可随时切换固定时刻，不依赖网络。
+            </p>
+          </article>
+
+          <article class="feature-item">
+            <div class="feature-item__num">03</div>
+            <h3 class="feature-item__title" data-zh="零追踪，零上传" data-en="Zero Data Collected">零追踪，零上传</h3>
+            <p class="feature-item__desc"
+               data-zh="无广告、无第三方统计 SDK，所有设置与缓存均留在设备本地。查看 <a class='inline-link' href='privacy/'>隐私政策</a>。"
+               data-en="No ads, no analytics, and no servers. Everything stays on your iPhone. Read our <a class='inline-link' href='privacy/'>Privacy Policy</a>."
+               data-html="true">
+              无广告、无第三方统计 SDK，所有设置与缓存均留在设备本地。查看 <a class="inline-link" href="privacy/">隐私政策</a>。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="section__head">
+          <div class="kicker">03 / SUPPORT</div>
+          <h2 class="section__title" data-zh="支持与联系" data-en="Support &amp; Contact">支持与联系</h2>
+        </div>
+
+        <div class="contact-strip">
+          <span class="contact-strip__text"
+                data-zh="使用中遇到问题或有建议，欢迎邮件联系："
+                data-en="Questions or feedback? Reach out anytime via email:">
+            使用中遇到问题或有建议，欢迎邮件联系：
+          </span>
+          <div class="contact-strip__actions">
+            <a class="inline-link" href="mailto:pomelochuan@gmail.com"><code>pomelochuan@gmail.com</code></a>
+            <a class="inline-link" href="privacy/" data-zh="查看隐私政策 →" data-en="Privacy Policy →">查看隐私政策 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span data-zh="© 2026 Pixel Timer（像素时钟）" data-en="© 2026 Pixel Timer">© 2026 Pixel Timer（像素时钟）</span>
+      <div class="footer__links">
+        <a href="privacy/" data-zh="隐私政策" data-en="Privacy Policy">隐私政策</a>
+        <a href="#support" data-zh="技术支持" data-en="Support">技术支持</a>
+        <a href="assets/fonts/Silkscreen-OFL.txt" data-zh="字体许可 (OFL)" data-en="Font License (OFL)">字体许可 (OFL)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js" defer></script>
+</body>
+</html>
