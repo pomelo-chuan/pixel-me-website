@@ -254,9 +254,19 @@ img {
   color: var(--btn-fg);
 }
 
+pixel-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.theme-toggle pixel-icon,
 .theme-toggle svg {
-  width: 13px;
-  height: 13px;
+  width: 16px;
+  height: 16px;
   display: block;
 }
 
@@ -292,15 +302,15 @@ img {
 }
 
 .lang-menu__globe {
-  width: 13px;
-  height: 13px;
+  width: 16px;
+  height: 16px;
   color: var(--ink-muted);
   flex-shrink: 0;
 }
 
 .lang-menu__chevron {
-  width: 11px;
-  height: 11px;
+  width: 16px;
+  height: 16px;
   color: var(--ink-muted);
   flex-shrink: 0;
   transition: transform 0.15s ease;

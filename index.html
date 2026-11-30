@@ -75,20 +75,20 @@
         </div>
         <div class="theme-toggle" role="group" aria-label="Appearance">
           <button type="button" data-set-theme="light" aria-pressed="false" title="浅色模式" aria-label="Light mode">
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="2.8"/><path d="M8 1.5v1.3M8 13.2v1.3M1.5 8h1.3M13.2 8h1.3M3.4 3.4l.9.9M11.7 11.7l.9.9M12.6 3.4l-.9.9M4.3 11.7l-.9.9"/></svg>
+            <pixel-icon name="sun" size="16"></pixel-icon>
           </button>
           <button type="button" data-set-theme="dark" aria-pressed="false" title="暗黑模式" aria-label="Dark mode">
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.3 9.7A5.6 5.6 0 0 1 6.3 2.7a5.6 5.6 0 1 0 7 7Z"/></svg>
+            <pixel-icon name="moon" size="16"></pixel-icon>
           </button>
           <button type="button" data-set-theme="system" aria-pressed="true" title="跟随系统" aria-label="System appearance">
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2.5" width="12" height="8.5" rx="1.2"/><path d="M5.5 13.5h5M8 11v2.5"/></svg>
+            <pixel-icon name="monitor" size="16"></pixel-icon>
           </button>
         </div>
         <div class="lang-menu" data-lang-menu>
           <button type="button" class="lang-menu__trigger" data-lang-trigger aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
-            <svg class="lang-menu__globe" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M2.2 8h11.6M8 2a9.5 9.5 0 0 1 2.4 6A9.5 9.5 0 0 1 8 14a9.5 9.5 0 0 1-2.4-6A9.5 9.5 0 0 1 8 2Z"/></svg>
+            <pixel-icon class="lang-menu__globe" name="globe" size="16"></pixel-icon>
             <span class="lang-menu__label" data-lang-current>简体中文</span>
-            <svg class="lang-menu__chevron" width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+            <pixel-icon class="lang-menu__chevron" name="chevron-down" size="16"></pixel-icon>
           </button>
           <div class="lang-menu__list" role="listbox" aria-label="Language" hidden>
             <button type="button" role="option" lang="zh-Hans" data-set-lang="zh" aria-selected="true"><span>简体中文</span></button>
@@ -109,7 +109,7 @@
           <div class="hero__copy">
             <div class="kicker">
               <span class="kicker__dot"></span>
-              <span data-zh="IOS 16+ · 100% 离线运行 · 简体中文 / 繁體中文 / English / 日本語" data-en="IOS 16+ · 100% OFFLINE · English / 简体中文 / 繁體中文 / 日本語" data-zh-hant="IOS 16+ · 100% 離線運作 · 繁體中文 / 简体中文 / English / 日本語" data-ja="IOS 16+ · 100% オフライン · 日本語 / English / 简体中文 / 繁體中文">IOS 16+ · 100% 离线运行 · 简体中文 / 繁體中文 / English / 日本語</span>
+              <span data-zh="iOS 16+ · 完全离线 · 支持 8 种语言" data-en="iOS 16+ · 100% OFFLINE · 8 LANGUAGES" data-zh-hant="iOS 16+ · 完全離線 · 支援 8 種語言" data-ja="iOS 16+ · 完全オフライン · 8言語対応">iOS 16+ · 完全离线 · 支持 8 种语言</span>
             </div>
             <h1 class="hero__title" data-zh="放在桌面上的离线像素时钟" data-en="A quiet offline pixel clock for iPhone" data-zh-hant="放在桌面上的離線像素時鐘" data-ja="デスクに置きたくなるオフラインのピクセル時計">放在桌面上的离线像素时钟</h1>
             <p class="hero__desc"
@@ -954,8 +954,8 @@
                 <dd data-zh="12/24 小时制、日期显示开关，支持跟随系统地区或 5 种固定日期样例" data-en="12/24-hour toggle, optional date line, system locale or fixed formats" data-zh-hant="12/24 小時制、日期顯示開關，支援跟隨系統地區或 5 種固定日期範例" data-ja="12/24時間切替、日付表示のオン/オフ、システム地域連動または5種類の固定形式に対応">12/24 小时制、日期显示开关，支持跟随系统地区或 5 种固定日期样例</dd>
               </div>
               <div class="spec-row">
-                <dt data-zh="原生四语言界面" data-en="4 Native Languages" data-zh-hant="原生四語言介面" data-ja="4言語にネイティブ対応">原生四语言界面</dt>
-                <dd data-zh="自动跟随 iOS 首选语言（简体中文 / 繁體中文 / English / 日本語）及浅深色外观" data-en="Follows iOS preferred language (English / 简体中文 / 繁體中文 / 日本語) and system dark mode" data-zh-hant="自動跟隨 iOS 偏好語言（繁體中文 / 简体中文 / English / 日本語）及淺深色外觀" data-ja="iOS の優先言語（日本語 / English / 简体中文 / 繁體中文）とライト・ダーク外観に自動追従">自动跟随 iOS 首选语言（简体中文 / 繁體中文 / English / 日本語）及浅深色外观</dd>
+                <dt data-zh="八种界面语言" data-en="8 App Languages" data-zh-hant="八種介面語言" data-ja="8言語に対応">八种界面语言</dt>
+                <dd data-zh="在「设置 › 通用 › 语言」跟随系统或手动选择：简体中文、繁体中文、英语、日语、韩语、德语、法语、西班牙语。切换立即生效，不改变日期格式或小时制。" data-en="In Settings › General › Language, follow the system or choose English, Simplified or Traditional Chinese, Japanese, Korean, German, French, or Spanish. Changes take effect immediately without changing your date or time format." data-zh-hant="在「設定 › 一般 › 語言」跟隨系統或手動選擇：繁體中文、簡體中文、英語、日語、韓語、德語、法語、西班牙語。切換立即生效，不會變更日期或時間格式。" data-ja="「設定 › 一般 › 言語」でシステム設定に従うか、日本語、簡体字中国語、繁体字中国語、英語、韓国語、ドイツ語、フランス語、スペイン語から選択できます。すぐに反映され、日付や時刻の表示形式は変わりません。">在「设置 › 通用 › 语言」跟随系统或手动选择：简体中文、繁体中文、英语、日语、韩语、德语、法语、西班牙语。切换立即生效，不改变日期格式或小时制。</dd>
               </div>
               <div class="spec-row">
                 <dt data-zh="隐私与零追踪" data-en="Privacy First" data-zh-hant="隱私權與零追蹤" data-ja="プライバシー重視・追跡ゼロ">隐私与零追踪</dt>
@@ -1048,6 +1048,7 @@
     </div>
   </footer>
 
+  <script src="assets/js/pixel-icon.min.js?v=20261130" defer></script>
   <script src="assets/js/i18n.js?v=20261130" defer></script>
 </body>
 </html>
