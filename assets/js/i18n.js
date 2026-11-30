@@ -81,6 +81,51 @@
     }
   }
 
+  function isDarkActive() {
+    var attr = document.documentElement.getAttribute("data-theme");
+    if (attr === "dark") return true;
+    if (attr === "light") return false;
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+
+  function syncHeroToTheme() {
+    var stage = document.querySelector("[data-hero-stage]");
+    if (!stage) return;
+    var screen = stage.querySelector(".hero-frame__screen");
+    if (!screen || screen.getAttribute("data-hero-manual") === "true") return;
+    var phase = isDarkActive() ? "night" : "dusk";
+    var pill = stage.querySelector('[data-hero-set="' + phase + '"]');
+    if (pill) {
+      applyHeroPill(stage, pill, false);
+    }
+  }
+
+  function applyHeroPill(stage, pill, manual) {
+    var screen = stage.querySelector(".hero-frame__screen");
+    var customImg = stage.querySelector('[data-hero-img="custom"]');
+    var hh = stage.querySelector("[data-hero-hh]");
+    var mm = stage.querySelector("[data-hero-mm]");
+    if (!screen || !customImg) return;
+
+    var src = pill.getAttribute("data-src");
+    var time = (pill.getAttribute("data-time") || "18:07").split(":");
+    var tone = pill.getAttribute("data-tone") || "bright";
+
+    customImg.setAttribute("src", src);
+    screen.setAttribute("data-hero-phase", "custom");
+    screen.setAttribute("data-hero-tone", tone);
+    if (manual) {
+      screen.setAttribute("data-hero-manual", "true");
+    }
+    if (hh && time[0]) hh.textContent = time[0];
+    if (mm && time[1]) mm.textContent = time[1];
+
+    var pills = stage.querySelectorAll("[data-hero-set]");
+    for (var i = 0; i < pills.length; i++) {
+      pills[i].setAttribute("aria-pressed", pills[i] === pill ? "true" : "false");
+    }
+  }
+
   function applyTheme(mode, persist) {
     if (mode !== "light" && mode !== "dark" && mode !== "system") mode = "system";
     if (mode === "system") {
@@ -101,6 +146,7 @@
     for (var i = 0; i < btns.length; i++) {
       btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-set-theme") === mode ? "true" : "false");
     }
+    syncHeroToTheme();
   }
 
   var initial = detectLang();
@@ -111,15 +157,45 @@
   document.addEventListener("click", function (e) {
     var themeBtn = e.target.closest("[data-set-theme]");
     if (themeBtn) {
+      var stage = document.querySelector("[data-hero-stage]");
+      if (stage) {
+        var screen = stage.querySelector(".hero-frame__screen");
+        if (screen) screen.removeAttribute("data-hero-manual");
+      }
       applyTheme(themeBtn.getAttribute("data-set-theme"), true);
       return;
     }
-    var btn = e.target.closest("[data-set-lang]");
-    if (!btn) return;
-    var next = btn.getAttribute("data-set-lang");
-    if (next === "zh" || next === "en") {
-      applyLang(next, true);
-      updateThemeLabels(next);
+
+    var langBtn = e.target.closest("[data-set-lang]");
+    if (langBtn) {
+      var next = langBtn.getAttribute("data-set-lang");
+      if (next === "zh" || next === "en") {
+        applyLang(next, true);
+        updateThemeLabels(next);
+      }
+      return;
+    }
+
+    var heroPill = e.target.closest("[data-hero-set]");
+    if (heroPill) {
+      var heroStage = heroPill.closest("[data-hero-stage]");
+      if (heroStage) applyHeroPill(heroStage, heroPill, true);
+      return;
+    }
+
+    var sceneChip = e.target.closest("[data-scene-src]");
+    if (sceneChip) {
+      var card = sceneChip.closest("[data-scene-card]");
+      if (!card) return;
+      var mainImg = card.querySelector("[data-scene-main]");
+      var nextSrc = sceneChip.getAttribute("data-scene-src");
+      if (mainImg && nextSrc) {
+        mainImg.setAttribute("src", nextSrc);
+      }
+      var chips = card.querySelectorAll("[data-scene-src]");
+      for (var i = 0; i < chips.length; i++) {
+        chips[i].setAttribute("aria-pressed", chips[i] === sceneChip ? "true" : "false");
+      }
     }
   });
 
