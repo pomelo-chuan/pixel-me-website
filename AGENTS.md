@@ -14,6 +14,6 @@
 
 ## 静态站约束与验证
 
-- 使用 `npm ci` 安装依赖，`npm run build` 构建，Cloudflare Pages 发布目录为 `dist/`。保持浏览器端资源自托管。四语言隐私政策正文在 `src/content/privacy/` 中以 Markdown 维护。
+- 使用 `npm ci` 安装依赖，`npm run build` 构建，Cloudflare Pages 发布目录为 `dist/`。生产页面按锁文件版本从 `cdn.jsdelivr.net` 加载共享第三方 JS，站点代码和静态素材由本站托管。四语言隐私政策正文在 `src/content/privacy/` 中以 Markdown 维护。
 - 页面文案、功能特性与静态素材需与关联 iOS 仓库 `/Users/pomelo/github/pixel-timer` 保持一致，同步维护简中 / 繁中 / EN / 日本語四语言与浅/暗黑模式。
 - 修改页面、样式或图标脚本后，在本地静态服务打开首页与 `/privacy/` 检查浅/暗黑模式、语言切换及浏览器控制台无报错。

@@ -261,7 +261,7 @@ pixel-icon {
 }
 
 .lang-menu__trigger {
-  @apply inline-flex items-center;
+  @apply relative inline-flex items-center;
   gap: 5px;
   height: 28px;
   padding: 0 8px;
@@ -278,9 +278,18 @@ pixel-icon {
 }
 
 .lang-menu__trigger:hover,
-.lang-menu__trigger[aria-expanded="true"] {
+.lang-menu__trigger:focus-within {
   border-color: var(--ink-muted);
   background: var(--paper-tint);
+}
+
+.lang-menu__trigger:focus-within {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.lang-menu__trigger select {
+  @apply absolute inset-0 h-full w-full cursor-pointer opacity-0;
 }
 
 .lang-menu__globe {
@@ -295,11 +304,6 @@ pixel-icon {
   height: 16px;
   color: var(--ink-muted);
   @apply shrink-0;
-  transition: transform 0.15s ease;
-}
-
-.lang-menu__trigger[aria-expanded="true"] .lang-menu__chevron {
-  transform: rotate(180deg);
 }
 
 /* Labels */

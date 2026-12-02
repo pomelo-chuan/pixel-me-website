@@ -3,8 +3,25 @@ import { defineConfig } from "vite"
 import react from "@vitejs/plugin-react"
 import tailwindcss from "@tailwindcss/vite"
 import MarkdownIt from "markdown-it"
+import lockfile from "./package-lock.json" with { type: "json" }
 
 const markdown = new MarkdownIt({ html: false })
+
+// Use the same package versions for browser hydration and local prerendering.
+function cdnModule(name, subpath = "") {
+  const { version } = lockfile.packages[`node_modules/${name}`]
+  return `https://cdn.jsdelivr.net/npm/${name}@${version}${subpath}/+esm`
+}
+
+const imports = {
+  react: cdnModule("react"),
+  "react/jsx-runtime": cdnModule("react", "/jsx-runtime"),
+  "react-dom": cdnModule("react-dom"),
+  "react-dom/client": cdnModule("react-dom", "/client"),
+  "class-variance-authority": cdnModule("class-variance-authority"),
+  clsx: cdnModule("clsx"),
+  "tailwind-merge": cdnModule("tailwind-merge"),
+}
 
 export default defineConfig({
   plugins: [
@@ -22,6 +39,10 @@ export default defineConfig({
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
   build: {
     assetsDir: "assets/build",
-    rollupOptions: { input: ["index.html", "privacy/index.html"] },
+    rollupOptions: {
+      input: ["index.html", "privacy/index.html"],
+      external: Object.keys(imports),
+      output: { paths: imports },
+    },
   },
 })

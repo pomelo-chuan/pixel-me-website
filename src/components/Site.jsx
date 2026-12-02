@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react"
 import { Preferences, detectLang, languages, normalizeLang, readPreference, savePreference } from "../lib/preferences"
 import { Button } from "./ui/button"
-import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuRadioGroup, DropdownMenuRadioItem } from "./ui/dropdown-menu"
 
 const labels = {
   zh: { brand: "像素时钟", scenes: "风景", pets: "伙伴", clock: "外观", widgets: "小组件", privacy: "隐私政策", home: "返回首页", overview: "产品介绍", support: "技术支持", font: "字体许可 (OFL)", copyright: "© 2026 Pixel Clock（像素时钟）", rights: "保留所有权利", light: "浅色模式", dark: "暗黑模式", system: "跟随系统" },
@@ -14,22 +13,16 @@ const themeIcons = { light: "sun", dark: "moon", system: "monitor" }
 
 function LanguageMenu({ lang, onChange }) {
   return (
-    <DropdownMenu modal={false}>
-      <DropdownMenuTrigger asChild>
-        <Button variant="language" aria-label="Language">
-          <pixel-icon class="lang-menu__globe" name="globe" size="16" />
-          <span lang={languages[lang].tag}>{languages[lang].name}</span>
-          <pixel-icon class="lang-menu__chevron" name="chevron-down" size="16" />
-        </Button>
-      </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" aria-label="Language">
-        <DropdownMenuRadioGroup value={lang} onValueChange={onChange}>
-          {Object.entries(languages).map(([key, { name, tag }]) => (
-            <DropdownMenuRadioItem key={key} value={key} lang={tag}>{name}</DropdownMenuRadioItem>
-          ))}
-        </DropdownMenuRadioGroup>
-      </DropdownMenuContent>
-    </DropdownMenu>
+    <label className="lang-menu__trigger">
+      <pixel-icon class="lang-menu__globe" name="globe" size="16" aria-hidden="true" />
+      <span aria-hidden="true" lang={languages[lang].tag}>{languages[lang].name}</span>
+      <pixel-icon class="lang-menu__chevron" name="chevron-down" size="16" aria-hidden="true" />
+      <select aria-label="Language" value={lang} onChange={event => onChange(event.target.value)}>
+        {Object.entries(languages).map(([key, { name, tag }]) => (
+          <option key={key} value={key} lang={tag}>{name}</option>
+        ))}
+      </select>
+    </label>
   )
 }
 

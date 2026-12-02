@@ -15,7 +15,7 @@ export function Hero({ t }) {
             <p className="hero__desc">{t("four-hand-crafted-pixel-landscapes-following-local")}</p>
           </div>
           <div className="hero__actions">
-            <Button asChild><a href="#support">{t("coming-to-the-app-store")}</a></Button>
+            <Button href="#support">{t("coming-to-the-app-store")}</Button>
             <span className="hero__meta">{t("iphone-portrait-landscape-keep-awake-widgets")}</span>
           </div>
         </div>
