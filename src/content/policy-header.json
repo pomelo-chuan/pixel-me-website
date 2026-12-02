@@ -1,0 +1,68 @@
+{
+  "pixel-clock-privacy-policy": {
+    "zh": "像素时钟（Pixel Clock）隐私政策",
+    "zh-hant": "像素時鐘（Pixel Clock）隱私權政策",
+    "en": "Pixel Clock Privacy Policy",
+    "ja": "ピクセル時計 プライバシーポリシー"
+  },
+  "applies-to-pixel-clock-ios-app-home": {
+    "zh": "适用应用：像素时钟 / 像素時鐘 / Pixel Clock / ピクセル時計（iOS 及主屏幕小组件）",
+    "zh-hant": "適用應用程式：像素時鐘 / 像素时钟 / Pixel Clock / ピクセル時計（iOS 及主畫面小工具）",
+    "en": "Applies to: Pixel Clock / 像素时钟 / ピクセル時計 (iOS App & Home Screen Widget)",
+    "ja": "対象アプリ：ピクセル時計 / Pixel Clock（iOS アプリおよびホーム画面ウィジェット）"
+  },
+  "effective-date-november-29-2026": {
+    "zh": "生效日期：2026 年 11 月 29 日",
+    "zh-hant": "生效日期：2026 年 11 月 29 日",
+    "en": "Effective Date: November 29, 2026",
+    "ja": "発効日：2026年11月29日"
+  },
+  "data-collection": {
+    "zh": "DATA COLLECTION",
+    "zh-hant": "DATA COLLECTION",
+    "en": "DATA COLLECTION",
+    "ja": "DATA COLLECTION"
+  },
+  "no-personal-data-collected": {
+    "zh": "不收集任何个人数据",
+    "zh-hant": "不收集任何個人資料",
+    "en": "No personal data collected",
+    "ja": "個人データは一切収集しません"
+  },
+  "network-sdks": {
+    "zh": "NETWORK & SDKS",
+    "zh-hant": "NETWORK & SDKS",
+    "en": "NETWORK & SDKS",
+    "ja": "NETWORK & SDKS"
+  },
+  "100-offline-no-third-party-sdks": {
+    "zh": "100% 离线 · 无第三方追踪",
+    "zh-hant": "100% 離線 · 無第三方追蹤",
+    "en": "100% offline · No third-party SDKs",
+    "ja": "100% オフライン・外部 SDK なし"
+  },
+  "location-optional": {
+    "zh": "LOCATION (OPTIONAL)",
+    "zh-hant": "LOCATION (OPTIONAL)",
+    "en": "LOCATION (OPTIONAL)",
+    "ja": "LOCATION (OPTIONAL)"
+  },
+  "optional-approximate-location-on-device-only": {
+    "zh": "仅本机粗略定位算日照，绝不上传",
+    "zh-hant": "僅本機粗略定位算日照，絕不上傳",
+    "en": "Optional approximate location, on-device only",
+    "ja": "任意のおおよその位置情報・端末内計算のみ"
+  },
+  "local-storage": {
+    "zh": "LOCAL STORAGE",
+    "zh-hant": "LOCAL STORAGE",
+    "en": "LOCAL STORAGE",
+    "ja": "LOCAL STORAGE"
+  },
+  "preferences-stored-locally-on-your-iphone": {
+    "zh": "仅本机保存外观与小组件偏好",
+    "zh-hant": "僅本機保存外觀與小工具偏好",
+    "en": "Preferences stored locally on your iPhone",
+    "ja": "設定はすべて iPhone 本体内にのみ保存"
+  }
+}

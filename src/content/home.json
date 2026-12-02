@@ -1,0 +1,896 @@
+{
+  "default": {
+    "zh": "默认场景",
+    "zh-hant": "預設場景",
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "tideline-city-orange-white-cat": {
+    "zh": "汐轨城 · 橘白猫",
+    "zh-hant": "汐軌城 · 橘白貓",
+    "en": "Tideline City · Orange & White Cat",
+    "ja": "汐軌シティ · 茶白猫"
+  },
+  "tap-to-preview-local-daylight-transitions": {
+    "zh": "点击切换全天四时天光预览",
+    "zh-hant": "點擊切換全天四時天光預覽",
+    "en": "Tap to preview local daylight transitions",
+    "ja": "タップして時間帯ごとの光の変化をプレビュー"
+  },
+  "ios-15-100-offline-8-languages": {
+    "zh": "iOS 15+ · 完全离线 · 支持 8 种语言",
+    "zh-hant": "iOS 15+ · 完全離線 · 支援 8 種語言",
+    "en": "iOS 15+ · 100% OFFLINE · 8 LANGUAGES",
+    "ja": "iOS 15+ · 完全オフライン · 8言語対応"
+  },
+  "a-quiet-offline-pixel-clock-for-iphone": {
+    "zh": "放在桌面上的离线像素时钟",
+    "zh-hant": "放在桌面上的離線像素時鐘",
+    "en": "A quiet offline pixel clock for iPhone",
+    "ja": "デスクに置きたくなるオフラインのピクセル時計"
+  },
+  "four-hand-crafted-pixel-landscapes-following-local": {
+    "zh": "四处随当地天光流转的手绘像素风景、四位有独立作息与整点举牌报时的像素伙伴、自由定制的表盘与色彩描边、四景自动屏保以及主屏幕小组件。无广告、无账号、完全离线运行。",
+    "zh-hant": "四處隨當地天光流轉的手繪像素風景、四位擁有獨立作息與整點舉牌報時的像素夥伴、自由自訂的錶盤與色彩描邊、四景自動螢幕保護以及主畫面小工具。無廣告、無帳號、完全離線運作。",
+    "en": "Four hand-crafted pixel landscapes following local sunlight, four pixel pets with daily routines and hourly time signs, customizable clock faces, typography & effects, an auto-cycling screensaver, and matching Home Screen widgets—with zero ads, no accounts, and no tracking.",
+    "ja": "現地の日照にあわせて移ろう4つの手描きピクセル風景、1日の生活リズムと毎正時の時報ボードを持つ4匹のピクセルペット、自由にカスタマイズできる文字盤と縁取り・影、4シーン自動スクリーンセーバー、ホーム画面ウィジェットを搭載。広告なし・アカウント不要・完全オフライン。"
+  },
+  "coming-to-the-app-store": {
+    "zh": "即将登陆 App Store",
+    "zh-hant": "即將登上 App Store",
+    "en": "Coming to the App Store",
+    "ja": "App Store でまもなく公開"
+  },
+  "iphone-portrait-landscape-keep-awake-widgets": {
+    "zh": "iPhone · 横竖屏自适应 · 屏幕常亮 · 小组件",
+    "zh-hant": "iPhone · 直橫向自適應 · 螢幕常亮 · 小工具",
+    "en": "iPhone · Portrait & Landscape · Keep Awake · Widgets",
+    "ja": "iPhone · 縦横対応 · 常時点灯 · ウィジェット"
+  },
+  "living-pixel-landscapes": {
+    "zh": "手绘动态像素风景",
+    "zh-hant": "手繪動態像素風景",
+    "en": "Living Pixel Landscapes",
+    "ja": "手描きドット絵の動く風景"
+  },
+  "night-dawn-day-dusk": {
+    "zh": "夜·晨·昼·暮 四态天光",
+    "zh-hant": "夜·晨·晝·暮 四態天光",
+    "en": "Night · Dawn · Day · Dusk",
+    "ja": "夜・朝・昼・夕の4段階の光"
+  },
+  "pixel-pets-35-actions": {
+    "zh": "像素伙伴 · 35 组动作",
+    "zh-hant": "像素夥伴 · 35 組動作",
+    "en": "Pixel Pets · 35 Actions",
+    "ja": "ピクセルペット · 全35アクション"
+  },
+  "free-drag-hourly-signs": {
+    "zh": "自由拖拽 · 整点举牌报时",
+    "zh-hant": "自由拖曳 · 整點舉牌報時",
+    "en": "Free Drag · Hourly Signs",
+    "ja": "自由配置 · 毎正時の時報ボード"
+  },
+  "clock-faces-typefaces": {
+    "zh": "表盘 × 像素数字字体",
+    "zh-hant": "錶盤 × 像素數字字型",
+    "en": "Clock Faces × Typefaces",
+    "ja": "文字盤 × ピクセル書体"
+  },
+  "color-stroke-shadow": {
+    "zh": "色彩 · 描边 · 阴影全定制",
+    "zh-hant": "色彩 · 描邊 · 陰影全自訂",
+    "en": "Color · Stroke · Shadow",
+    "ja": "色・縁取り・影を自由に調整"
+  },
+  "fully-offline-on-device": {
+    "zh": "纯本机离线运行",
+    "zh-hant": "純本機離線運作",
+    "en": "Fully Offline On-Device",
+    "ja": "完全オフライン・端末内完結"
+  },
+  "no-ads-no-tracking": {
+    "zh": "零广告 · 零账号 · 零追踪",
+    "zh-hant": "零廣告 · 零帳號 · 零追蹤",
+    "en": "No Ads · No Tracking",
+    "ja": "広告なし・アカウント不要・追跡ゼロ"
+  },
+  "four-pixel-landscapes-following-real-daylight": {
+    "zh": "四处像素风景，随真实天光自然流转",
+    "zh-hant": "四處像素風景，隨真實天光自然流轉",
+    "en": "Four Pixel Landscapes Following Real Daylight",
+    "ja": "現実の太陽と移ろう、4つのピクセル風景"
+  },
+  "every-landscape-is-composited-live-in-spritekit": {
+    "zh": "所有场景均由多层 SpriteKit 像素画实时合成，按经过秒数驱动云层、电车、红帆、树梢与水波。点击下方任意场景的「夜·晨·昼·暮」缩略图可即时预览不同时段。",
+    "zh-hant": "所有場景皆由多層 SpriteKit 像素畫即時合成，依經過秒數驅動雲層、電車、紅帆、樹梢與水波。點擊下方任一場景的「夜·晨·晝·暮」縮圖即可即時預覽不同時段。",
+    "en": "Every landscape is composited live in SpriteKit from layered pixel art. Clouds drift, trains and sailboats pass, treetops sway, and water ripples. Tap the Night / Dawn / Day / Dusk chips on any card to preview.",
+    "ja": "すべてのシーンは多層ピクセル素材を SpriteKit でリアルタイム合成。経過時間にあわせて雲・電車・帆船・木々の梢・さざ波が自然に動きます。下の「夜・朝・昼・夕」チップをタップすると各時間帯をプレビューできます。"
+  },
+  "on-device-solar-engine": {
+    "zh": "离线天文日照引擎",
+    "zh-hant": "離線天文日照引擎",
+    "en": "ON-DEVICE SOLAR ENGINE",
+    "ja": "オフライン日照エンジン"
+  },
+  "accurate-local-sunrise-sunset-100-offline": {
+    "zh": "不用联网，也能看见窗外此刻的天色",
+    "zh-hant": "不用連網，也能看見窗外此刻的天色",
+    "en": "Accurate local sunrise & sunset—100% offline",
+    "ja": "ネット不要で、いま窓の外にある空の色を再現"
+  },
+  "when-enabled-pixel-clock-computes-local-sunrise": {
+    "zh": "开启「使用当地日照」后，仅在设备本地依据约 3 公里粗略位置、日期与时区估算真实日出、日落与太阳高度角（极昼极夜诚实着色，不虚构升落）；亦可随时切为「固定时刻」，拖动 00:00–23:00 滑杆锁定你最爱的光影。",
+    "zh-hant": "開啟「使用當地日照」後，僅於裝置本機依據約 3 公里粗略位置、日期與時區估算真實日出、日落與太陽高度角（極晝極夜誠實著色，不虛構升落）；亦可隨時切換為「固定時刻」，拖動 00:00–23:00 滑桿鎖定最喜愛的光影。",
+    "en": "When enabled, Pixel Clock computes local sunrise, sunset, and solar altitude offline using approximate (~3 km) coordinates, date, and time zone—handling polar day/night honestly. Or switch to Fixed Time (00:00–23:00) to lock any mood without affecting the actual clock reading.",
+    "ja": "「現地の日照を使う」をオンにすると、端末内のみでおおよその位置（約3km精度）・日付・タイムゾーンから日の出・日の入り・太陽高度をオフライン計算（白夜や極夜も正確に反映）。「固定時刻」に切り替えれば 00:00–23:00 のスライダーで好みの時間帯の光を固定できます。"
+  },
+  "dawn-sunrise": {
+    "zh": "清晨 · 日出",
+    "zh-hant": "清晨 · 日出",
+    "en": "Dawn · Sunrise",
+    "ja": "早朝・日の出"
+  },
+  "day-noon": {
+    "zh": "晴昼 · 正午",
+    "zh-hant": "晴晝 · 正午",
+    "en": "Day · Noon",
+    "ja": "日中・正午"
+  },
+  "sunset-dusk": {
+    "zh": "日落 · 暮霞",
+    "zh-hant": "日落 · 暮霞",
+    "en": "Sunset · Dusk",
+    "ja": "日没・薄暮"
+  },
+  "night-city-glow": {
+    "zh": "入夜 · 窗灯",
+    "zh-hant": "入夜 · 窗燈",
+    "en": "Night · City Glow",
+    "ja": "夜・街明かり"
+  },
+  "tideline-city": {
+    "zh": "汐轨城",
+    "zh-hant": "汐軌城",
+    "en": "Tideline City",
+    "ja": "汐軌シティ"
+  },
+  "a-red-and-white-radio-mast-faces": {
+    "zh": "红白电波塔与观测塔隔湾相望。每隔 48 秒，一列红白相间的港线电车驶上钢拱高架桥。入夜后，沿岸层层楼宇亮起暖黄的窗灯。",
+    "zh-hant": "紅白電波塔與觀測塔隔灣相望。每隔 48 秒，一列紅白相間的港線電車駛上鋼拱高架橋。入夜後，沿岸層層樓宇亮起暖黃的窗燈。",
+    "en": "A red-and-white radio mast faces the observation tower across the bay. Every 48 seconds, a red-and-white harbor train crosses the steel arches. After dusk, rows of amber windows light up the waterfront.",
+    "ja": "赤と白の電波塔と展望塔が湾を挟んで向かい合います。48秒ごとに、赤と白の電車が鋼鉄のアーチ橋を渡ります。夜になると、湾岸に立ち並ぶビルの窓に暖かな明かりが灯ります。"
+  },
+  "48s-passing-train": {
+    "zh": "电车 48s 穿桥",
+    "zh-hant": "電車 48s 穿橋",
+    "en": "48s passing train",
+    "ja": "48秒ごとに電車が通過"
+  },
+  "solar-arc": {
+    "zh": "太阳高度轨迹",
+    "zh-hant": "太陽高度軌跡",
+    "en": "Solar arc",
+    "ja": "太陽高度と連動"
+  },
+  "night-city-lights": {
+    "zh": "入夜港湾窗灯",
+    "zh-hant": "入夜港灣窗燈",
+    "en": "Night city lights",
+    "ja": "夜の湾岸ライトアップ"
+  },
+  "lakeside": {
+    "zh": "湖畔",
+    "zh-hant": "湖畔",
+    "en": "Lakeside",
+    "ja": "湖畔"
+  },
+  "spruce-birch-and-oak-form-a-little": {
+    "zh": "云杉、白桦和栎树沿岸长成一片小树林，树梢随风轻摆。隔着湖水，木船屋坐落在层叠的山脊下；入夜，窗灯在水面映出一线暖光。",
+    "zh-hant": "雲杉、白樺和櫟樹沿岸長成一片小樹林，樹梢隨風輕擺。隔著湖水，木船屋坐落在層疊的山脊下；入夜，窗燈在水面映出一線暖光。",
+    "en": "Spruce, birch, and oak form a little grove on the shore, their crowns swaying in the breeze. Across the lake, a wooden boathouse sits below layered ridges. At night, its window casts a warm reflection on the water.",
+    "ja": "トウヒ、シラカバ、ナラが湖畔に小さな森をつくり、梢がそよ風に揺れます。対岸には山並みを背にした木造の舟小屋。夜になると、窓の明かりが湖面に映ります。"
+  },
+  "5-drifting-cloud-layers": {
+    "zh": "五层流云摆动",
+    "zh-hant": "五層流雲擺動",
+    "en": "5 drifting cloud layers",
+    "ja": "5層の流れる雲"
+  },
+  "lakeside-grove": {
+    "zh": "湖畔小树林",
+    "zh-hant": "湖畔小樹林",
+    "en": "Lakeside grove",
+    "ja": "湖畔の小さな森"
+  },
+  "sun-moon-reflections": {
+    "zh": "日月星湖面倒影",
+    "zh-hant": "日月星湖面倒影",
+    "en": "Sun & moon reflections",
+    "ja": "太陽と月の湖面リフレクション"
+  },
+  "reed-cove": {
+    "zh": "芦帆湾",
+    "zh-hant": "蘆帆灣",
+    "en": "Reed Cove",
+    "ja": "葦の入り江"
+  },
+  "a-tall-ship-crosses-the-cove-every": {
+    "zh": "双桅帆船每 84 秒驶过海湾。浪花漫上沙滩又退去，岸边散落着贝壳和海星，还有小螃蟹。轻点「湖边小鸭」，看它在浅水里扑腾。",
+    "zh-hant": "雙桅帆船每 84 秒駛過海灣。浪花漫上沙灘又退去，岸邊散落著貝殼和海星，還有小螃蟹。輕點「湖邊小鴨」，看牠在淺水裡拍水。",
+    "en": "A tall ship crosses the cove every 84 seconds. Waves wash up and recede along a beach dotted with shells, starfish and little crabs. Tap the Lake Duckling to see it splash in the shallows.",
+    "ja": "2本マストの帆船が84秒ごとに入り江を横切ります。波が寄せては返す砂浜には、貝殻やヒトデ、小さなカニも。「湖畔の子アヒル」をタップすると、浅瀬で水遊びをします。"
+  },
+  "two-masted-tall-ship": {
+    "zh": "双桅高帆船",
+    "zh-hant": "雙桅高帆船",
+    "en": "Two-masted tall ship",
+    "ja": "2本マストの帆船"
+  },
+  "waves-on-the-sand": {
+    "zh": "浪花冲滩",
+    "zh-hant": "浪花沖灘",
+    "en": "Waves on the sand",
+    "ja": "砂浜の波打ち際"
+  },
+  "duckling-splash-easter-egg": {
+    "zh": "小鸭戏水彩蛋",
+    "zh-hant": "小鴨戲水彩蛋",
+    "en": "Duckling splash Easter egg",
+    "ja": "子アヒルの水遊び演出"
+  },
+  "a-cozy-corner-convenience-store-beneath-rolling": {
+    "zh": "霞光云海与远山松林下的街角便利店：电线杆、公交候车亭与路边停放的小车相伴，飞鸟每 16 秒掠过天际；入夜后满载货架的温暖橱窗与路灯亮起，宛如深夜治愈据点。",
+    "zh-hant": "霞光雲海與遠山松林下的街角便利商店：電線桿、公車候車亭與路邊停放的小車相伴，飛鳥每 16 秒掠過天際；入夜後滿載貨架的溫暖櫥窗與路燈亮起，宛如深夜療癒據點。",
+    "en": "A cozy corner convenience store beneath rolling sunset clouds and pine hills—complete with utility poles, a bus shelter, parked cars, and birds flying past every 16 seconds. After dark, warm storefront windows light up the street.",
+    "ja": "夕焼けの雲海と松林の山並みを背にした街角のコンビニ。電柱やバス停、路肩の車が並び、16秒ごとに鳥が空を横切ります。夜になると温かい店内と街灯が灯ります。"
+  },
+  "16s-passing-birds": {
+    "zh": "飞鸟 16s 掠空",
+    "zh-hant": "飛鳥 16s 掠空",
+    "en": "16s passing birds",
+    "ja": "16秒ごとに鳥が飛来"
+  },
+  "cloudbank-pines": {
+    "zh": "云海与松林",
+    "zh-hant": "雲海與松林",
+    "en": "Cloudbank & pines",
+    "ja": "雲海と松林"
+  },
+  "warm-night-storefront": {
+    "zh": "深夜温暖橱窗",
+    "zh-hant": "深夜溫暖櫥窗",
+    "en": "Warm night storefront",
+    "ja": "夜のあたたかな店先"
+  },
+  "four-pixel-companions-with-daily-routines": {
+    "zh": "四位像素伙伴，有自己的日夜作息",
+    "zh-hant": "四位像素夥伴，有自己的日夜作息",
+    "en": "Four Pixel Companions With Daily Routines",
+    "ja": "1日のリズムで暮らす、4匹のピクセルペット"
+  },
+  "each-pet-runs-on-hand-drawn-multi": {
+    "zh": "每位伙伴都由逐帧像素动作图谱驱动，清晨苏醒、白昼嬉戏、入夜酣睡。可随时轻点互动、长按拖放至任意位置，或在极简时刻一键隐藏。",
+    "zh-hant": "每位夥伴皆由逐格像素動作圖譜驅動，清晨甦醒、白晝嬉戲、入夜酣睡。可隨時輕點互動、按住拖放至任意位置，或在極簡時刻一鍵隱藏。",
+    "en": "Each pet runs on hand-drawn multi-frame sprite sheets with time-of-day routines—waking at dawn, playing by day, and curling up at night. Tap to interact, drag to place anywhere, or toggle pets off anytime.",
+    "ja": "手描きのドット絵アニメーションで、朝に目覚め、昼に遊び、夜に眠る4匹のペット。タップで反応し、ドラッグで画面内の好きな場所へ配置でき、ワンタップで非表示にもできます。"
+  },
+  "orange-white-cat": {
+    "zh": "橘白猫",
+    "zh-hant": "橘白貓",
+    "en": "Orange & White Cat",
+    "ja": "茶白猫"
+  },
+  "default-13-actions": {
+    "zh": "默认伙伴 · 13 组动作",
+    "zh-hant": "預設夥伴 · 13 組動作",
+    "en": "Default · 13 actions",
+    "ja": "デフォルト · 13アクション"
+  },
+  "stretches-and-washes-at-6-am-plays": {
+    "zh": "06:00 伸懒腰洗脸，白天滚毛线球、追蝴蝶、钻纸箱、吃小鱼干、到处溜达，傍晚安静张望，21:00 蜷缩入睡。",
+    "zh-hant": "06:00 伸懶腰洗臉，白天滾毛線球、追蝴蝶、鑽紙箱、吃小魚乾、四處溜達，傍晚安靜張望，21:00 蜷縮入睡。",
+    "en": "Stretches and washes at 6 AM; plays with yarn, chases butterflies, peeks from a cardboard box, snacks on fish, and strolls by day; curls up to sleep at 9 PM.",
+    "ja": "朝6時に伸びをして顔を洗い、昼は毛糸玉遊び・蝶追い・段ボール・お魚おやつ・お散歩。夕方は静かに外を眺め、夜9時に丸くなって眠ります。"
+  },
+  "floppy-eared-puppy": {
+    "zh": "垂耳小狗",
+    "zh-hant": "垂耳小狗",
+    "en": "Floppy-eared Puppy",
+    "ja": "たれ耳の子犬"
+  },
+  "playful-8-actions": {
+    "zh": "活力满满 · 8 组动作",
+    "zh-hant": "活力滿滿 · 8 組動作",
+    "en": "Playful · 8 actions",
+    "ja": "元気いっぱい · 8アクション"
+  },
+  "bounds-across-the-quay-after-its-morning": {
+    "zh": "清晨伸完懒腰便在岸边撒欢奔跑、玩皮球、欢快跳跃，偶尔好奇歪头看你；轻点会蹦起来献出小红心，夜里乖乖打盹。",
+    "zh-hant": "清晨伸完懶腰便在岸邊撒歡奔跑、玩皮球、歡快跳躍，偶爾好奇歪頭看你；輕點會蹦起來獻出小紅心，夜裡乖乖打盹。",
+    "en": "Bounds across the quay after its morning stretch—playing fetch, leaping joyfully, and tilting its head curiously. Tap to make it jump with a pixel heart; naps peacefully at night.",
+    "ja": "朝の伸びのあとは元気に駆け回り、ボール遊びやジャンプ、首をかしげる仕草も。タップすると跳ねてハートを贈り、夜はすやすや眠ります。"
+  },
+  "chick": {
+    "zh": "小鸡",
+    "zh-hant": "小雞",
+    "en": "Chick",
+    "ja": "ひよこ"
+  },
+  "grows-daily-9-actions": {
+    "zh": "一日成长 · 9 组动作",
+    "zh-hant": "一日成長 · 9 組動作",
+    "en": "Grows daily · 9 actions",
+    "ja": "1日で成長 · 9アクション"
+  },
+  "plays-out-a-charming-one-day-growth": {
+    "zh": "藏着一段「一日成长记」：06:00 从蛋壳破壳而出，上午毛茸茸地啄食小跑，15:00 长成昂首阔步、放声打鸣的小公鸡，夜晚安心入眠。",
+    "zh-hant": "藏著一段「一日成長記」：06:00 從蛋殼破殼而出，上午毛茸茸地啄食小跑，15:00 長成昂首闊步、放聲啼鳴的小公雞，夜晚安心入眠。",
+    "en": "Plays out a charming one-day growth story: hatches from an egg at 6 AM, pecks and dashes as a fluffy yellow chick all morning, struts and crows proudly after 3 PM, then tucks in at night.",
+    "ja": "1日の中で成長する小さな物語。朝6時に殻から孵り、午前中はふわふわのひよことして駆け回り、15時には立派な若鶏に成長して鳴き、夜に眠りにつきます。"
+  },
+  "lake-duckling": {
+    "zh": "湖边小鸭",
+    "zh-hant": "湖邊小鴨",
+    "en": "Lake Duckling",
+    "ja": "湖畔の子アヒル"
+  },
+  "scene-easter-egg-5-actions": {
+    "zh": "场景彩蛋 · 5 组动作",
+    "zh-hant": "場景彩蛋 · 5 組動作",
+    "en": "Scene Easter egg · 5 actions",
+    "ja": "シーン限定演出 · 5アクション"
+  },
+  "waddles-along-the-shore-and-flaps-its": {
+    "zh": "沿着岸线摇摆漫步、扑棱小翅膀；来到「芦帆湾」时，拍翅互动会自动替换成水花四溅的浅水嬉戏，夜晚贴岸打盹。",
+    "zh-hant": "沿著岸線搖擺漫步、撲棱小翅膀；來到「蘆帆灣」時，拍翅互動會自動替換成水花四濺的淺水嬉戲，夜晚貼岸打盹。",
+    "en": "Waddles along the shore and flaps its tiny wings when tapped. In Reed Cove, its flap action automatically transforms into a joyful water splash before dozing off by the bank at night.",
+    "ja": "水辺をよちよち歩き、タップすると小さな羽をパタパタ。「葦の入り江」にいるときだけは水しぶきを上げる専用アクションに変化します。"
+  },
+  "hourly-time-sign": {
+    "zh": "HOURLY TIME SIGN",
+    "zh-hant": "HOURLY TIME SIGN",
+    "en": "HOURLY TIME SIGN",
+    "ja": "HOURLY TIME SIGN"
+  },
+  "hourly-time-signs-with-warm-night-glow": {
+    "zh": "整点举牌报时，夜晚自带暖光小牌",
+    "zh-hant": "整點舉牌報時，夜晚自帶暖光小牌",
+    "en": "Hourly Time Signs With Warm Night Glow",
+    "ja": "毎正時の時報ボード、夜はほんのり暖色に点灯"
+  },
+  "at-the-top-of-every-hour-your": {
+    "zh": "每逢整点（如 10:00、18:00），像素伙伴会单手高举蝴蝶结木牌为你报时 60 秒，自动适配 12/24 小时制，入夜后牌面还会点亮暖黄微光。靠近屏幕边缘时自动微调位置防裁切，也可在设置里一键「预览举牌」或随时开关。",
+    "zh-hant": "每逢整點（如 10:00、18:00），像素夥伴會單手高舉蝴蝶結木牌為你報時 60 秒，自動配合 12/24 小時制，入夜後牌面還會點亮暖黃微光。靠近螢幕邊緣時自動微調位置防止裁切，也可在設定裡一鍵「預覽舉牌」或隨時開關。",
+    "en": "At the top of every hour, your pet holds up an animated ribbon-topped pixel placard for 60 seconds—matching 12/24-hour settings and glowing warmly at night. Smart edge clearance prevents clipping near borders, and you can preview or toggle it anytime in Settings.",
+    "ja": "毎正時（10:00 や 18:00 など）になると、ペットがリボン付きの木製ボードを60秒間掲げて時刻をお知らせ。12/24時間表示に対応し、夜は暖かい明かりが灯ります。画面端の見切れも自動調整され、設定から「ボード確認」やオン/オフ切替も可能です。"
+  },
+  "night-glow-sign-22-00": {
+    "zh": "夜间暖光举牌 · 22:00",
+    "zh-hant": "夜間暖光舉牌 · 22:00",
+    "en": "Night glow sign · 22:00",
+    "ja": "夜の点灯時報ボード · 22:00"
+  },
+  "night-routine-shore-nap": {
+    "zh": "入夜作息 · 贴岸打盹",
+    "zh-hant": "入夜作息 · 貼岸打盹",
+    "en": "Night routine · Shore nap",
+    "ja": "夜の過ごし方 · 水辺でうたた寝"
+  },
+  "tap-drag-accessibility": {
+    "zh": "TAP, DRAG & ACCESSIBILITY",
+    "zh-hant": "TAP, DRAG & ACCESSIBILITY",
+    "en": "TAP, DRAG & ACCESSIBILITY",
+    "ja": "TAP, DRAG & ACCESSIBILITY"
+  },
+  "tap-to-cheer-drag-anywhere-reduce-motion": {
+    "zh": "轻点互动 · 长按任意拖放 · 关怀无障碍",
+    "zh-hant": "輕點互動 · 按住任意拖放 · 關懷輔助使用",
+    "en": "Tap to Cheer, Drag Anywhere & Reduce Motion",
+    "ja": "タップで反応・自由にドラッグ配置・視差効果を減らす対応"
+  },
+  "tap-your-pet-to-trigger-a-joyful": {
+    "zh": "轻点宠物触发专属互动并冒出像素爱心；长按宠物即可自由拖至屏幕任意落脚点，横屏与竖屏位置独立记忆，巡逻时还会智能避让时钟读数区。若偏好纯粹风景，可在设置中关闭「显示宠物」并保留上次角色与站位。开启系统「减弱动态效果」后，场景与宠物保持清晰静帧、冒号常亮，单击仍温柔呈现静态爱心。",
+    "zh-hant": "輕點寵物觸發專屬互動並冒出像素愛心；按住寵物即可自由拖曳至螢幕任意落腳點，直向與橫向位置獨立記憶，巡邏時還會智慧避讓時鐘讀數區。若偏好純粹風景，可在設定中關閉「顯示寵物」並保留上次角色與站位。開啟系統「減少動態效果」後，場景與寵物保持清晰靜格、冒號常亮，輕點仍溫柔呈現靜態愛心。",
+    "en": "Tap your pet to trigger a joyful animation and floating pixel heart. Long-press and drag to place it anywhere—portrait and landscape coordinates are saved separately, and patrolling automatically avoids overlapping the clock. Toggle Show Pet off for pure scenery while remembering your layout, and enjoy thoughtful Reduce Motion support with crisp still frames and a steady colon.",
+    "ja": "ペットをタップすると愛らしい反応とピクセルハートを表示。長押しドラッグで画面内の好きな位置へ配置でき、縦向き・横向きごとに位置を記憶し、時計エリアを避けて歩き回ります。「ペットを表示」をオフにして風景だけ楽しむこともでき、iOS の「視差効果を減らす」有効時は静止画と常時点灯コロンで穏やかに表示します。"
+  },
+  "3-clock-faces-6-pixel-typefaces-visual": {
+    "zh": "三款表盘、六套像素字形与自由配色",
+    "zh-hant": "三款錶盤、六套像素字型與自由配色",
+    "en": "3 Clock Faces, 6 Pixel Typefaces & Visual Effects",
+    "ja": "3種類の文字盤、6つのピクセル書体と自在な配色"
+  },
+  "tap-the-clock-or-date-to-open": {
+    "zh": "轻点时钟或日期，在半屏面板中选用日照配色、13 种纯色、自定义颜色或 6 组渐变。调整渐变两端的颜色或拖动滑块旋转方向，主页上的时间和日期会同步变化。在面板内上下滑动，还能调整描边和阴影及其自定义颜色。",
+    "zh-hant": "輕點時鐘或日期，在半屏面板中選用日照配色、13 種純色、自訂顏色或 6 組漸層。調整漸層兩端的顏色或拖動滑桿旋轉方向，主畫面上的時間和日期會同步變化。在面板內上下捲動，還能調整描邊和陰影及其自訂顏色。",
+    "en": "Tap the clock or date to open the half-height panel. Follow the sunlight, choose from 13 solid colors or 6 gradients, or pick a custom color. The date always matches the time. Change either end of a gradient or rotate it with the slider to see both update on the home clock. Scroll inside the panel to customize outlines, shadows, and their colors.",
+    "ja": "時計または日付をタップすると、画面の下半分で日照に合わせた自動配色、13色の単色、カスタムカラー、6種類のグラデーションを選べます。日付の配色は常に時刻と同じです。両端の色やスライダーの角度を変えると、ホーム画面の時刻と日付にすぐ反映されます。パネル内をスクロールすれば、縁取りや影のカスタムカラーも調整できます。"
+  },
+  "three-clock-faces-80-140-fine-scaling": {
+    "zh": "三款表盘样式 · 80%–140% 逐格缩放",
+    "zh-hant": "三款錶盤樣式 · 80%–140% 逐格縮放",
+    "en": "Three Clock Faces · 80%–140% Fine Scaling",
+    "ja": "3種類の文字盤 · 80%–140% サイズ調整"
+  },
+  "date-am-pm-scale-in-proportion": {
+    "zh": "日期与 AM/PM 随表盘比例同步缩放",
+    "zh-hant": "日期與 AM/PM 隨錶盤比例同步縮放",
+    "en": "Date & AM/PM scale in proportion",
+    "ja": "日付と午前/午後も文字盤に合わせて連動拡大縮小"
+  },
+  "digital": {
+    "zh": "横排数字",
+    "zh-hant": "橫排數字",
+    "en": "Digital",
+    "ja": "横並びの数字"
+  },
+  "classic-wide-horizontal-digits-with-a-1": {
+    "zh": "经典横排大数字，时分冒号亮一秒、暗一秒，与六款像素字体全部兼容。",
+    "zh-hant": "經典橫排大數字，時分冒號亮一秒、暗一秒，與六款像素字型全面相容。",
+    "en": "Classic wide horizontal digits with a 1-second breathing colon. Supports all 6 pixel typefaces.",
+    "ja": "1秒ごとに点滅するコロンを備えた定番の横並びデジタル表示。全6種類の書体に対応。"
+  },
+  "round-dial": {
+    "zh": "刻度圆盘",
+    "zh-hant": "圓形刻度",
+    "en": "Round Dial",
+    "ja": "丸型の文字盤"
+  },
+  "minimal-pixel-grid-analog-dial-with-12": {
+    "zh": "33×33 像素网格绘制的极简指针圆盘，十二刻度与粗细时针分针在夜空下格外优雅。",
+    "zh-hant": "以 33×33 像素格繪製的極簡指針圓盤，十二刻度與粗細時針分針在夜空下格外優雅。",
+    "en": "Minimal pixel-grid analog dial with 12 crisp hour markers and chunky hour & minute hands.",
+    "ja": "33×33 のピクセルグリッドで描いたミニマルなアナログ文字盤。12の目盛りと針が夜空に映えます。"
+  },
+  "stacked-digits": {
+    "zh": "上下数字",
+    "zh-hant": "上下數字",
+    "en": "Stacked Digits",
+    "ja": "縦並びの数字"
+  },
+  "bold-two-line-stacked-hours-and-minutes": {
+    "zh": "时分双行大字叠放，放在书桌或床头支架上隔着半间屋也能一眼看清。",
+    "zh-hant": "時分雙行大字疊放，放在書桌或床頭支架上隔著半間房也能一眼看清。",
+    "en": "Bold two-line stacked hours and minutes—effortlessly readable from across your desk or bedside.",
+    "ja": "時と分を上下2段に大きく配置。デスクスタンドやベッドサイドから離れた位置でもはっきり読めます。"
+  },
+  "six-curated-pixel-typefaces": {
+    "zh": "六套精选像素数字字形",
+    "zh-hant": "六套精選像素數字字型",
+    "en": "Six Curated Pixel Typefaces",
+    "ja": "厳選した6種類のピクセル書体"
+  },
+  "open-source-ofl-fonts-with-built-in": {
+    "zh": "全部采用开源字体并内置离线 OFL 许可全文",
+    "zh-hant": "皆採用開源字型並內建離線 OFL 授權全文",
+    "en": "Open-source OFL fonts with built-in offline license viewer",
+    "ja": "オープンソース書体を採用し、オフラインで OFL ライセンス全文を確認可能"
+  },
+  "original": {
+    "zh": "原版",
+    "zh-hant": "原版",
+    "en": "Original",
+    "ja": "標準"
+  },
+  "custom-bitmap": {
+    "zh": "手绘点阵",
+    "zh-hant": "手繪點陣",
+    "en": "Custom Bitmap",
+    "ja": "手描きドット"
+  },
+  "fusion": {
+    "zh": "缝合",
+    "zh-hant": "縫合",
+    "en": "Fusion",
+    "ja": "融合"
+  },
+  "arcade": {
+    "zh": "街机",
+    "zh-hant": "街機",
+    "en": "Arcade",
+    "ja": "アーケード"
+  },
+  "dots": {
+    "zh": "点阵",
+    "zh-hant": "點陣",
+    "en": "Dots",
+    "ja": "ドット"
+  },
+  "lcd": {
+    "zh": "液晶",
+    "zh-hant": "液晶",
+    "en": "LCD",
+    "ja": "液晶"
+  },
+  "crt": {
+    "zh": "显像",
+    "zh-hant": "顯像",
+    "en": "CRT",
+    "ja": "ブラウン管"
+  },
+  "colors-strokes-pixel-shadows": {
+    "zh": "颜色、描边与像素阴影",
+    "zh-hant": "顏色、描邊與像素陰影",
+    "en": "Colors, Strokes & Pixel Shadows",
+    "ja": "色・縁取り・ピクセル影のカスタマイズ"
+  },
+  "adapts-automatically-to-sunlight-or-customize-freely": {
+    "zh": "默认随日照明暗自动反色，也可自由配色并一键「恢复默认」",
+    "zh-hant": "預設隨日照明暗自動反色，也可自由配色並一鍵「恢復預設」",
+    "en": "Adapts automatically to sunlight, or customize freely with one-tap reset",
+    "ja": "標準では日照にあわせて自動コントラスト調整。自由配色やワンタップリセットにも対応"
+  },
+  "auto-sunlight": {
+    "zh": "自动 · 随日照",
+    "zh-hant": "自動 · 隨日照",
+    "en": "Auto · Sunlight",
+    "ja": "自動・日照連動"
+  },
+  "slate-ink-by-day-warm-cream-at": {
+    "zh": "昼墨青灰 / 夜暖奶白，无描边无阴影",
+    "zh-hant": "晝墨青灰 / 夜暖奶白，無描邊無陰影",
+    "en": "Slate ink by day, warm cream at night",
+    "ja": "昼はスレート / 夜はウォームクリーム（縁取り・影なし）"
+  },
+  "warm-cream-thin-stroke": {
+    "zh": "暖奶白 + 细描边",
+    "zh-hant": "暖奶白 + 細描邊",
+    "en": "Warm Cream + Thin Stroke",
+    "ja": "ウォームクリーム + 細め縁取り"
+  },
+  "crisp-legibility-over-bright-skies-water": {
+    "zh": "在晴空与浅湾背景上同样清晰利落",
+    "zh-hant": "在晴空與淺灣背景上同樣清晰俐落",
+    "en": "Crisp legibility over bright skies & water",
+    "ja": "明るい青空や水辺の背景でもくっきり見やすい"
+  },
+  "sunset-gold-bold-stroke-pixel-shadow": {
+    "zh": "落日金 + 粗描边 + 像素阴影",
+    "zh-hant": "落日金 + 粗描邊 + 像素陰影",
+    "en": "Sunset Gold + Bold Stroke + Pixel Shadow",
+    "ja": "サンセットゴールド + 太め縁取り + ピクセル影"
+  },
+  "retro-handheld-depth-paired-with-twilight-clouds": {
+    "zh": "浓郁复古掌机立体质感，呼应暮色云海",
+    "zh-hant": "濃郁復古掌機立體質感，呼應暮色雲海",
+    "en": "Retro handheld depth paired with twilight clouds",
+    "ja": "夕暮れの雲海に映えるレトロ携帯機風の立体感"
+  },
+  "mint-green-lake-green-stroke": {
+    "zh": "薄荷绿 + 湖深绿描边",
+    "zh-hant": "薄荷綠 + 湖深綠描邊",
+    "en": "Mint Green + Lake Green Stroke",
+    "ja": "ミントグリーン + レイクグリーン縁取り"
+  },
+  "gentle-night-glow-with-balanced-contrast": {
+    "zh": "柔和夜光氛围，不刺眼亦不丢失层次",
+    "zh-hant": "柔和夜光氛圍，不刺眼亦不失層次",
+    "en": "Gentle night glow with balanced contrast",
+    "ja": "目にやさしくコントラストも保たれる夜の配色"
+  },
+  "curated-swatches": {
+    "zh": "精选色板",
+    "zh-hant": "精選色板",
+    "en": "CURATED SWATCHES",
+    "ja": "厳選カラーパレット"
+  },
+  "cream": {
+    "zh": "暖奶白",
+    "zh-hant": "暖奶白",
+    "en": "Cream",
+    "ja": "ウォームクリーム"
+  },
+  "slate": {
+    "zh": "墨青灰",
+    "zh-hant": "墨青灰",
+    "en": "Slate",
+    "ja": "スレート"
+  },
+  "sky": {
+    "zh": "晴空蓝",
+    "zh-hant": "晴空藍",
+    "en": "Sky",
+    "ja": "スカイブルー"
+  },
+  "mint": {
+    "zh": "薄荷绿",
+    "zh-hant": "薄荷綠",
+    "en": "Mint",
+    "ja": "ミントグリーン"
+  },
+  "gold": {
+    "zh": "落日金",
+    "zh-hant": "落日金",
+    "en": "Gold",
+    "ja": "サンセットゴールド"
+  },
+  "coral": {
+    "zh": "珊瑚橘",
+    "zh-hant": "珊瑚橘",
+    "en": "Coral",
+    "ja": "コーラル"
+  },
+  "custom-picker": {
+    "zh": "自定义取色",
+    "zh-hant": "自訂取色",
+    "en": "Custom Picker",
+    "ja": "カスタムカラー"
+  },
+  "stroke-shadow": {
+    "zh": "描边与阴影",
+    "zh-hant": "描邊與陰影",
+    "en": "STROKE & SHADOW",
+    "ja": "縁取りと影"
+  },
+  "stroke-width-slide-from-0-off-to": {
+    "zh": "描边粗细：滑块调节，0% 关闭，100% 最粗；支持自动反色与自定义颜色",
+    "zh-hant": "描邊粗細：滑桿調整，0% 關閉，100% 最粗；支援自動反色與自訂顏色",
+    "en": "Stroke width: slide from 0% (off) to 100% (thickest), with auto contrast & custom color",
+    "ja": "縁取りの太さ：スライダーで0%（なし）から100%（最大）まで調整。自動コントラストとカスタムカラーに対応"
+  },
+  "shadow-off-pixel-soft-with-strength-slider": {
+    "zh": "阴影：无 / 像素硬影 / 柔和投影；支持强度调节与自定义颜色",
+    "zh-hant": "陰影：無 / 像素硬影 / 柔和投影；支援強度調整與自訂顏色",
+    "en": "Shadow: Off / Pixel / Soft, with strength slider & custom color",
+    "ja": "影：なし / ピクセル / ソフト。強さ調整とカスタムカラーに対応"
+  },
+  "home-screen-widgets-screensaver-everyday-details": {
+    "zh": "主屏幕小组件、四景屏保与日常细节",
+    "zh-hant": "主畫面小工具、四景螢幕保護與日常細節",
+    "en": "Home Screen Widgets, Screensaver & Everyday Details",
+    "ja": "ホーム画面ウィジェット、スクリーンセーバーと細部のこだわり"
+  },
+  "more-than-a-full-screen-desk-clock": {
+    "zh": "不只是一款全屏桌面时钟——在主屏幕一瞥可见，闲置时自动轮播四处风景，连桌面图标与多语言细节都仔细打磨。",
+    "zh-hant": "不只是一款全螢幕桌面時鐘——在主畫面一瞥可見，閒置時自動輪播四處風景，連主畫面圖示與多語言細節都仔細打磨。",
+    "en": "More than a full-screen desk clock—glanceable on your Home Screen, serene as an auto-cycling screensaver, and thoughtfully finished down to alternate app icons and native localization.",
+    "ja": "フルスクリーン時計だけでなく、ホーム画面でのひと目確認、待機時の4シーン自動切替、変更可能なアプリアイコンや多言語対応まで丁寧に作り込みました。"
+  },
+  "home-screen-widgets": {
+    "zh": "HOME SCREEN WIDGETS",
+    "zh-hant": "HOME SCREEN WIDGETS",
+    "en": "HOME SCREEN WIDGETS",
+    "ja": "HOME SCREEN WIDGETS"
+  },
+  "pixel-landscapes-right-on-your-home-screen": {
+    "zh": "把像素风景装进 iPhone 主屏幕",
+    "zh-hant": "把像素風景裝進 iPhone 主畫面",
+    "en": "Pixel Landscapes Right on Your Home Screen",
+    "ja": "iPhone のホーム画面にピクセル風景を"
+  },
+  "available-in-small-and-medium-sizes-widgets": {
+    "zh": "支持小号与中号两种尺寸。小组件通过本机 App Group 与主应用共享所选场景、宠物、配色描边样式以及粗略日照坐标，不单独请求定位，也不受固定光线影响。iOS 18 及以上支持系统实时走时，轻点小组件即可直达全屏时钟。",
+    "zh-hant": "支援小型與中型兩種尺寸。小工具透過本機 App Group 與主應用程式共享所選場景、寵物、配色描邊樣式以及粗略日照座標，不單獨請求定位，也不受固定光線影響。iOS 18 及以上支援系統即時走時，輕點小工具即可直達全螢幕時鐘。",
+    "en": "Available in Small and Medium sizes. Widgets share your selected scene, pet, visual styling, and coarse solar coordinates locally via App Group—never requesting location separately. Features live system time on iOS 18+ (WidgetKit timeline on iOS 15–17), and tapping opens the full-screen clock.",
+    "ja": "小サイズ・中サイズの2種類に対応。選んだシーン・ペット・文字スタイル・おおよその日照座標を端末内の App Group でローカル共有し、ウィジェット単体で位置情報を要求しません。iOS 18 以上ではシステム標準のリアルタイム時刻表示に対応し、タップで全画面時計を開けます。"
+  },
+  "small-centered-pixel-time-over-square-scenery": {
+    "zh": "小号：居中大号像素数字，紧凑精致",
+    "zh-hant": "小型：置中大號像素數字，精巧緊湊",
+    "en": "Small: Centered pixel time over square scenery",
+    "ja": "小サイズ：正方形の風景に中央配置の見やすいピクセル時刻"
+  },
+  "medium-adds-localized-date-weekday-over-wide": {
+    "zh": "中号：额外显示本地日期与星期，视野开阔",
+    "zh-hant": "中型：額外顯示當地日期與星期，視野開闊",
+    "en": "Medium: Adds localized date & weekday over wide scenery",
+    "ja": "中サイズ：ワイドな風景に現地の日付と曜日も表示"
+  },
+  "automatically-shifts-between-daylight-nightfall": {
+    "zh": "随日出日落节点自动切换昼夜静帧",
+    "zh-hant": "隨日出日落節點自動切換晝夜靜格",
+    "en": "Automatically shifts between daylight & nightfall",
+    "ja": "日の出・日の入りに合わせて昼夜の静止画が自動切替"
+  },
+  "mon-nov-30": {
+    "zh": "11月30日 周一",
+    "zh-hant": "11月30日 週一",
+    "en": "Mon, Nov 30",
+    "ja": "11月30日(月)"
+  },
+  "auto-cycling-screensaver": {
+    "zh": "AUTO-CYCLING SCREENSAVER",
+    "zh-hant": "AUTO-CYCLING SCREENSAVER",
+    "en": "AUTO-CYCLING SCREENSAVER",
+    "ja": "AUTO-CYCLING SCREENSAVER"
+  },
+  "four-scene-auto-cycling-screensaver": {
+    "zh": "四景自动轮播屏保，桌面久看常新",
+    "zh-hant": "四景自動輪播螢幕保護，桌面久看常新",
+    "en": "Four-Scene Auto-Cycling Screensaver",
+    "ja": "4つの風景を自動切替するスクリーンセーバー"
+  },
+  "using-your-iphone-as-a-desk-or": {
+    "zh": "把手机立在工位或床头充电？开启「屏保」后，无操作达设定时长（1 / 3 / 5 / 10 / 15 / 30 分钟）即自动隐藏齿轮按钮，按设定间隔（30 秒 / 1 分 / 3 分 / 5 分）在勾选的 2–4 处风景间淡入轮播；轻点任意处即刻退出，不改默认场景与小组件。",
+    "zh-hant": "把手機立在辦公桌或床頭充電？開啟「螢幕保護」後，無操作達設定時長（1 / 3 / 5 / 10 / 15 / 30 分鐘）即自動隱藏齒輪按鈕，依設定間隔（30 秒 / 1 分 / 3 分 / 5 分）在勾選的 2–4 處風景間淡入輪播；輕點任意處即刻退出，不更動預設場景與小工具。",
+    "en": "Using your iPhone as a desk or bedside stand clock? Enable Screensaver to automatically hide controls after 1–30 minutes of inactivity and gently crossfade across 2–4 selected scenes every 30s to 5m. Tap anywhere to exit without changing your default scene or widget.",
+    "ja": "デスクや枕元で充電しながら時計に。「スクリーンセーバー」をオンにすると、無操作が設定時間（1〜30分）続いた際に設定ボタンを隠し、選んだ2〜4シーンを30秒〜5分間隔で穏やかに自動切替します。どこかをタップすれば即終了し、標準シーンやウィジェットは変わりません。"
+  },
+  "screensaver-city-1-4": {
+    "zh": "屏保 · 汐轨城 1/4",
+    "zh-hant": "螢幕保護 · 汐軌城 1/4",
+    "en": "Screensaver · City 1/4",
+    "ja": "セーバー · 汐軌シティ 1/4"
+  },
+  "screensaver-cove-2-4": {
+    "zh": "屏保 · 芦帆湾 2/4",
+    "zh-hant": "螢幕保護 · 蘆帆灣 2/4",
+    "en": "Screensaver · Cove 2/4",
+    "ja": "セーバー · 葦の入り江 2/4"
+  },
+  "screensaver-mart-3-4": {
+    "zh": "屏保 · Pixel Mart 3/4",
+    "zh-hant": "螢幕保護 · Pixel Mart 3/4",
+    "en": "Screensaver · Mart 3/4",
+    "ja": "セーバー · Pixel Mart 3/4"
+  },
+  "screensaver-lake-4-4": {
+    "zh": "屏保 · 湖畔 4/4",
+    "zh-hant": "螢幕保護 · 湖畔 4/4",
+    "en": "Screensaver · Lake 4/4",
+    "ja": "セーバー · 湖畔 4/4"
+  },
+  "three-alternate-app-icons": {
+    "zh": "三枚可换桌面图标",
+    "zh-hant": "三款可換主畫面圖示",
+    "en": "THREE ALTERNATE APP ICONS",
+    "ja": "選べる3種類のアプリアイコン"
+  },
+  "switch-your-home-screen-app-icon-anytime": {
+    "zh": "在「设置 → 桌面图标」随时切换你喜欢的主角头像，与手机桌面风格自然相配。",
+    "zh-hant": "在「設定 → 主畫面圖示」隨時切換你喜歡的主角頭像，與手機桌面風格自然相配。",
+    "en": "Switch your Home Screen app icon anytime in Settings → App Icon to match your favorite pet.",
+    "ja": "「設定 → アプリアイコン」からいつでもお気に入りのペットのアイコンへ切り替えられます。"
+  },
+  "cat": {
+    "zh": "橘白猫",
+    "zh-hant": "橘白貓",
+    "en": "Cat",
+    "ja": "茶白猫"
+  },
+  "default-2": {
+    "zh": "默认图标",
+    "zh-hant": "預設圖示",
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "puppy": {
+    "zh": "垂耳小狗",
+    "zh-hant": "垂耳小狗",
+    "en": "Puppy",
+    "ja": "たれ耳の子犬"
+  },
+  "alternate": {
+    "zh": "备选图标",
+    "zh-hant": "備選圖示",
+    "en": "Alternate",
+    "ja": "別バージョン"
+  },
+  "everyday-essentials": {
+    "zh": "更多实用设定",
+    "zh-hant": "更多實用設定",
+    "en": "EVERYDAY ESSENTIALS",
+    "ja": "日々の使いやすさ"
+  },
+  "portrait-landscape-keep-awake": {
+    "zh": "横竖屏 & 屏幕常亮",
+    "zh-hant": "直橫向 & 螢幕常亮",
+    "en": "Portrait, Landscape & Keep Awake",
+    "ja": "縦横対応・画面の常時点灯"
+  },
+  "dedicated-portrait-landscape-layouts-with-keep-awake": {
+    "zh": "竖屏、左右横屏独立构图，开启前台常亮即可变身桌面座钟",
+    "zh-hant": "直向、左右橫向獨立構圖，開啟螢幕常亮即可變身桌面座鐘",
+    "en": "Dedicated portrait & landscape layouts with Keep Awake for desk use",
+    "ja": "縦向き・左右横向きそれぞれ専用構図。常時点灯をオンにすれば置き時計に"
+  },
+  "time-date-formats": {
+    "zh": "时间与日期格式",
+    "zh-hant": "時間與日期格式",
+    "en": "Time & Date Formats",
+    "ja": "時刻と日付形式"
+  },
+  "12-24-hour-toggle-optional-date-line": {
+    "zh": "12/24 小时制、日期显示开关，支持跟随系统地区或 5 种固定日期样例",
+    "zh-hant": "12/24 小時制、日期顯示開關，支援跟隨系統地區或 5 種固定日期範例",
+    "en": "12/24-hour toggle, optional date line, system locale or fixed formats",
+    "ja": "12/24時間切替、日付表示のオン/オフ、システム地域連動または5種類の固定形式に対応"
+  },
+  "8-app-languages": {
+    "zh": "八种界面语言",
+    "zh-hant": "八種介面語言",
+    "en": "8 App Languages",
+    "ja": "8言語に対応"
+  },
+  "in-settings-general-language-follow-the-system": {
+    "zh": "在「设置 › 通用 › 语言」跟随系统或手动选择：简体中文、繁体中文、英语、日语、韩语、德语、法语、西班牙语。切换立即生效，不改变日期格式或小时制。",
+    "zh-hant": "在「設定 › 一般 › 語言」跟隨系統或手動選擇：繁體中文、簡體中文、英語、日語、韓語、德語、法語、西班牙語。切換立即生效，不會變更日期或時間格式。",
+    "en": "In Settings › General › Language, follow the system or choose English, Simplified or Traditional Chinese, Japanese, Korean, German, French, or Spanish. Changes take effect immediately without changing your date or time format.",
+    "ja": "「設定 › 一般 › 言語」でシステム設定に従うか、日本語、簡体字中国語、繁体字中国語、英語、韓国語、ドイツ語、フランス語、スペイン語から選択できます。すぐに反映され、日付や時刻の表示形式は変わりません。"
+  },
+  "privacy-first": {
+    "zh": "隐私与零追踪",
+    "zh-hant": "隱私權與零追蹤",
+    "en": "Privacy First",
+    "ja": "プライバシー重視・追跡ゼロ"
+  },
+  "no-servers-no-third-party-sdks-everything": {
+    "zh": "无服务器、无第三方 SDK，所有偏好与粗略日照坐标仅留本机。",
+    "zh-hant": "無伺服器、無第三方 SDK，所有偏好與粗略日照座標僅保留於本機。",
+    "en": "No servers, no third-party SDKs—everything stays on your iPhone.",
+    "ja": "サーバーや外部 SDK は一切なし。すべての設定とおおよその日照座標は端末内にのみ保存されます。"
+  },
+  "privacy-policy": {
+    "zh": "查看隐私政策",
+    "zh-hant": "查看隱私權政策",
+    "en": "Privacy Policy",
+    "ja": "プライバシーポリシー"
+  },
+  "faq-support": {
+    "zh": "常见问题与技术支持",
+    "zh-hant": "常見問題與技術支援",
+    "en": "FAQ & Support",
+    "ja": "よくある質問・サポート"
+  },
+  "how-do-i-add-the-pixel-clock": {
+    "zh": "如何把「像素时钟」小组件添加到 iPhone 主屏幕？",
+    "zh-hant": "如何把「像素時鐘」小工具加入 iPhone 主畫面？",
+    "en": "How do I add the Pixel Clock widget to my Home Screen?",
+    "ja": "「ピクセル時計」ウィジェットを iPhone のホーム画面に追加するには？"
+  },
+  "after-installing-and-opening-the-app-once": {
+    "zh": "安装并打开一次 App 后，长按主屏幕空白处点击左上角「编辑 → 添加小组件」，搜索「像素时钟」（英文为 Pixel Clock，日文为 ピクセル時計），选择小号或中号即可添加。你在 App 中切换场景、宠物或字体颜色描边后，小组件会自动同步更新。",
+    "zh-hant": "安裝並開啟一次 App 後，長按主畫面空白處點擊左上角「編輯 → 加入小工具」，搜尋「像素時鐘」（英文為 Pixel Clock，日文為 ピクセル時計），選擇小型或中型即可加入。你在 App 中切換場景、寵物或字型顏色描邊後，小工具會自動同步更新。",
+    "en": "After installing and opening the app once, long-press your Home Screen, tap Edit → Add Widget, search for “Pixel Clock” (or “像素时钟” / “ピクセル時計”), and choose Small or Medium. Changes to your scene, pet, or clock styling sync automatically.",
+    "ja": "アプリをインストールして一度起動したあと、ホーム画面の空きスペースを長押しし、左上の「編集 → ウィジェットを追加」から「ピクセル時計」（英語名：Pixel Clock）を検索して小・中サイズを選択してください。アプリ内でシーンやペット、文字スタイルを変更すると自動で同期されます。"
+  },
+  "does-it-work-without-location-permission-is": {
+    "zh": "不开启定位权限可以使用吗？位置信息会上传吗？",
+    "zh-hant": "不開啟定位權限可以使用嗎？位置資訊會上傳嗎？",
+    "en": "Does it work without Location permission? Is location ever uploaded?",
+    "ja": "位置情報の許可なしでも使えますか？位置データが送信されることはありますか？"
+  },
+  "yes-all-core-features-work-without-location": {
+    "zh": "完全可以。不授权定位时，时钟的全部核心功能均可正常使用，天光会采用示例日照（也可随时用「固定时刻」自由设定）。若开启「使用当地日照」，App 仅在本机使用约 3 公里精度的粗略位置离线计算太阳高度，绝不联网上传，撤销权限后会自动清除本地缓存。",
+    "zh-hant": "完全可以。未授權定位時，時鐘的所有核心功能皆可正常使用，天光會採用示例光線（也可隨時以「固定時刻」自由設定）。若開啟「使用當地日照」，App 僅於本機使用約 3 公里精度的粗略位置離線計算太陽高度，絕不連網上傳，撤銷權限後會自動清除本機快取。",
+    "en": "Yes! All core features work without location access, using sample daylight (or any Fixed Time you choose). If you opt in to “Use local sunlight”, Pixel Clock uses ~3 km approximate location strictly on-device to calculate sunrise and sunset—it never leaves your iPhone and clears automatically if permission is revoked.",
+    "ja": "はい、位置情報なしですべての基本機能をご利用いただけます（サンプルの日照、または「固定時刻」を使用）。「現地の日照を使う」を有効にした場合も、約3km精度のおおよその位置を端末内のみでオフライン計算に使用し、外部へ送信されることは一切ありません。許可を取り消すとキャッシュも自動消去されます。"
+  },
+  "how-do-i-customize-the-clock-face": {
+    "zh": "如何调整表盘风格或移动小宠物的位置？",
+    "zh-hant": "如何調整錶盤風格或移動小寵物的位置？",
+    "en": "How do I customize the clock face or move my pet?",
+    "ja": "文字盤のスタイル変更やペットの位置移動はどう行いますか？"
+  },
+  "tap-the-clock-or-date-directly-on": {
+    "zh": "轻点首页的时钟或日期即可打开「时钟外观」，自由切换三款表盘、六款字体、缩放大小及颜色/描边/阴影。在首页直接长按小宠物即可拖到任意位置（横竖屏分开记住），在「设置 → 宠物」中可一键恢复默认位置、预览整点举牌或隐藏宠物。",
+    "zh-hant": "輕點首頁的時鐘或日期即可開啟「時鐘外觀」，自由切換三款錶盤、六款字型、縮放大小及顏色／描邊／陰影。在首頁直接按住小寵物即可拖曳至任意位置（直橫向分開記憶），在「設定 → 寵物」中可一鍵恢復預設位置、預覽整點舉牌或隱藏寵物。",
+    "en": "Tap the clock or date directly on the home screen to open Clock Appearance (faces, fonts, size, color, stroke, and shadow). Long-press your pet on the home screen to drag it anywhere—portrait and landscape spots are remembered separately, and Settings → Pet lets you reset position, preview the hourly sign, or hide pets.",
+    "ja": "時計または日付をタップすると「時計の外観」が開き、文字盤・書体・サイズ・色・縁取り・影を変更できます。ホーム画面でペットを長押しドラッグすると好きな位置に配置でき（縦横別に記憶）、「設定 → ペット」から位置リセットや時報ボード確認、非表示切替が行えます。"
+  },
+  "which-iphone-models-and-ios-versions-are": {
+    "zh": "支持哪些 iPhone 和 iOS 系统版本？",
+    "zh-hant": "支援哪些 iPhone 與 iOS 系統版本？",
+    "en": "Which iPhone models and iOS versions are supported?",
+    "ja": "対応している iPhone モデルと iOS バージョンは？"
+  },
+  "requires-an-iphone-running-ios-15-or": {
+    "zh": "支持运行 iOS 15 及以上版本的 iPhone，适配竖屏与左右横屏。其中 iOS 18 及以上系统可在主屏幕小组件上使用系统原生实时动态时间显示。",
+    "zh-hant": "支援執行 iOS 15 及以上版本的 iPhone，適配直向與左右橫向。其中 iOS 18 及以上系統可在主畫面小工具上使用系統原生即時動態時間顯示。",
+    "en": "Requires an iPhone running iOS 15 or later, supporting portrait and both landscape orientations. iOS 18+ unlocks native live dynamic time updates on Home Screen widgets.",
+    "ja": "iOS 15 以降を搭載した iPhone に対応し、縦向きおよび左右の横向き表示をサポートしています。iOS 18 以降ではホーム画面ウィジェットでもシステム標準のリアルタイム時刻表示に対応します。"
+  },
+  "questions-or-suggestions-open-settings-general-contact": {
+    "zh": "遇到问题或有建议？在 App 的「设置 → 通用 → 联系&反馈」中写邮件，或直接发至：",
+    "zh-hant": "遇到問題或有建議？請在 App 的「設定 → 一般 → 聯絡與意見回饋」撰寫郵件，或直接寄至：",
+    "en": "Questions or suggestions? Open Settings → General → Contact & Feedback in the app, or email:",
+    "ja": "ご質問やご提案は、アプリの「設定 → 一般 → お問い合わせ・フィードバック」から、または次のアドレスへお送りください："
+  },
+  "privacy-policy-2": {
+    "zh": "查看隐私政策 →",
+    "zh-hant": "查看隱私權政策 →",
+    "en": "Privacy Policy →",
+    "ja": "プライバシーポリシーを見る →"
+  }
+}
