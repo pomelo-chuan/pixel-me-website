@@ -1,5 +1,7 @@
+import { usePreferences } from "../lib/preferences"
 
 export function Pets({ t }) {
+  const { lang } = usePreferences()
   return (
     <section className="section" id="pets">
       <div className="site-container">
@@ -126,6 +128,7 @@ export function Pets({ t }) {
             </div>
           </article>
         </div>
+        <a className="field-note-link" href={`/notes/pixel-paws/?lang=${lang}`}>{t("pixel-paws-note")} <pixel-icon name="chevron-right" size="16" aria-hidden="true" /></a>
       </div>
     </section>
   )

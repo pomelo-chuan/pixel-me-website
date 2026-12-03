@@ -1,4 +1,10 @@
 {
+  "pixel-paws-note": {
+    "zh": "开发手记 · 画一枚爪印，养一只像素猫",
+    "zh-hant": "開發手記 · 畫一枚爪印，養一隻像素貓",
+    "en": "Developer notes · Drawing a paw print, raising a pixel cat",
+    "ja": "開発ノート · 肉球を描く、ドットの猫を育てる"
+  },
   "default": {
     "zh": "默认场景",
     "zh-hant": "預設場景",

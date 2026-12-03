@@ -9,6 +9,9 @@ import { EmailLink } from "./src/components/EmailLink.js"
 import lockfile from "./package-lock.json" with { type: "json" }
 
 const markdown = new MarkdownIt({ html: false })
+// Markdown sources link to files in the repository. Vite serves public/ at the site root.
+const normalizeLink = markdown.normalizeLink
+markdown.normalizeLink = url => normalizeLink(url.replace(/^(?:\.\.\/)+public\//, "/"))
 const emailLinkHtml = renderToStaticMarkup(createElement(EmailLink))
 const renderText = markdown.renderer.rules.text
 markdown.renderer.rules.text = (...args) => renderText(...args).replaceAll("{{supportEmail}}", emailLinkHtml)
@@ -46,7 +49,7 @@ export default defineConfig({
   build: {
     assetsDir: "assets/build",
     rollupOptions: {
-      input: ["index.html", "privacy/index.html"],
+      input: ["index.html", "privacy/index.html", "notes/pixel-paws/index.html"],
       external: Object.keys(imports),
       output: { paths: imports },
     },

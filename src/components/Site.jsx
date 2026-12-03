@@ -26,7 +26,7 @@ function LanguageMenu({ lang, onChange }) {
   )
 }
 
-export function Site({ privacy = false, children }) {
+export function Site({ privacy = false, article = false, children }) {
   const [lang, setLang] = useState("zh")
   const [theme, setTheme] = useState("system")
   const [systemDark, setSystemDark] = useState(false)
@@ -90,7 +90,7 @@ export function Site({ privacy = false, children }) {
           </a>
           <nav className="nav" aria-label="Main navigation">
             <div className="nav__links">
-              {privacy ? <a href="/">{text.home}</a> : <span className="hide-mobile flex items-center gap-4">{sectionLinks}</span>}
+              {privacy || article ? <a href={article ? `/?lang=${lang}` : "/"}>{text.home}</a> : <span className="hide-mobile flex items-center gap-4">{sectionLinks}</span>}
               <a href="/privacy/" aria-current={privacy ? "page" : undefined} className={privacy ? "is-current" : undefined}>{text.privacy}</a>
             </div>
             <div className="theme-toggle" role="group" aria-label="Appearance">
@@ -111,7 +111,7 @@ export function Site({ privacy = false, children }) {
         <div className="site-container footer__inner">
           <span>{text.copyright}{privacy && ` · ${text.rights}`}</span>
           <div className="footer__links">
-            {privacy ? <><a href="/">{text.overview}</a><a href="/#support">{text.support}</a></> : <>{sectionLinks}<a href="/privacy/">{lang === "en" ? "Privacy Policy" : text.privacy}</a></>}
+            {privacy || article ? <><a href="/">{text.overview}</a><a href="/#support">{text.support}</a></> : <>{sectionLinks}<a href="/privacy/">{lang === "en" ? "Privacy Policy" : text.privacy}</a></>}
             <a href="/assets/fonts/Silkscreen-OFL.txt">{text.font}</a>
           </div>
         </div>
