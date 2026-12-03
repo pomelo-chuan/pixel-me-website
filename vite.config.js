@@ -3,9 +3,15 @@ import { defineConfig } from "vite"
 import react from "@vitejs/plugin-react"
 import tailwindcss from "@tailwindcss/vite"
 import MarkdownIt from "markdown-it"
+import { createElement } from "react"
+import { renderToStaticMarkup } from "react-dom/server"
+import { EmailLink } from "./src/components/EmailLink.js"
 import lockfile from "./package-lock.json" with { type: "json" }
 
 const markdown = new MarkdownIt({ html: false })
+const emailLinkHtml = renderToStaticMarkup(createElement(EmailLink))
+const renderText = markdown.renderer.rules.text
+markdown.renderer.rules.text = (...args) => renderText(...args).replaceAll("{{supportEmail}}", emailLinkHtml)
 
 // Use the same package versions for browser hydration and local prerendering.
 function cdnModule(name, subpath = "") {

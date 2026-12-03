@@ -30,4 +30,6 @@ If future versions introduce features that change how data is handled, we will u
 
 ## Contact Us
 
-If you have any questions about this Privacy Policy or how Pixel Clock handles your privacy, please contact us at [pomelochuan@gmail.com](mailto:pomelochuan@gmail.com).
+If you have any questions about this Privacy Policy or how Pixel Clock handles your privacy, please contact us by email.
+
+{{supportEmail}}

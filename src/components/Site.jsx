@@ -38,7 +38,7 @@ export function Site({ privacy = false, children }) {
     if (!document.querySelector("script[data-pixel-icon]")) {
       const script = document.createElement("script")
       script.dataset.pixelIcon = ""
-      script.src = "/assets/js/pixel-icon.min.js?v=20261130"
+      script.src = "/assets/js/pixel-icon.min.js?v=fccff6a8"
       document.head.append(script)
     }
     setLang(detectLang())

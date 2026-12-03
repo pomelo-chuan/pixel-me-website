@@ -30,4 +30,6 @@
 
 ## 聯絡我們
 
-若你對本隱私權政策或像素時鐘的資料處理方式有任何疑問，請透過電子郵件聯繫開發者：[pomelochuan@gmail.com](mailto:pomelochuan@gmail.com)。
+若你對本隱私權政策或像素時鐘的資料處理方式有任何疑問，請透過電子郵件聯繫開發者。
+
+{{supportEmail}}

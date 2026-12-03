@@ -1,3 +1,4 @@
+import { EmailLink } from "../components/EmailLink"
 
 export function Support({ t }) {
   return (
@@ -27,12 +28,8 @@ export function Support({ t }) {
         </div>
         <div className="contact-strip">
           <span className="contact-strip__text">{t("questions-or-suggestions-open-settings-general-contact")}</span>
-          <div className="contact-strip__actions">
-            <a className="inline-link" href="mailto:chuan1992@hotmail.com">
-              <code>chuan1992@hotmail.com</code>
-            </a>
-            <a className="inline-link" href="privacy/">{t("privacy-policy-2")}</a>
-          </div>
+          <EmailLink />
+          <a className="inline-link" href="privacy/">{t("privacy-policy-2")}</a>
         </div>
       </div>
     </section>

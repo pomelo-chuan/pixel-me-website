@@ -1434,7 +1434,7 @@ pixel-icon {
 }
 
 .inline-link,
-.prose a {
+.prose a:not(.btn) {
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -1442,7 +1442,7 @@ pixel-icon {
 }
 
 .inline-link:hover,
-.prose a:hover {
+.prose a:not(.btn):hover {
   color: var(--accent-dark);
 }
 
@@ -1496,7 +1496,7 @@ pixel-icon {
 
 /* Support */
 .contact-strip {
-  @apply flex flex-wrap items-center justify-between gap-3;
+  @apply flex flex-col items-start gap-3;
   padding: 16px 18px;
   background: var(--paper-soft);
   border: 1px solid var(--line);
@@ -1506,11 +1506,6 @@ pixel-icon {
 
 .contact-strip__text {
   color: var(--ink-muted);
-}
-
-.contact-strip__actions {
-  @apply flex flex-wrap items-center;
-  gap: 14px;
 }
 
 .contact-strip code {
