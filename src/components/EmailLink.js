@@ -1,6 +1,6 @@
 import { createElement } from "react"
 
-const address = "chuan1992@hotmail.com"
+const address = "hi@pixel-me.cc"
 
 export function EmailLink() {
   return createElement(
